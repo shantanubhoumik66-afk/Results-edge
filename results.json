@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-01T05:05:07.163485Z",
+ "updated": "2026-12-02T03:31:41.390060Z",
  "quarters": {
   "Sep 2026 (Q2 FY27)": {
    "good": [
     {
      "symbol": "HINDZINC",
      "name": "Hindustan Zinc Ltd.",
-     "mcap_cr": 229921,
+     "mcap_cr": 229900,
      "score": 75.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -77,9 +77,76 @@
      ]
     },
     {
+     "symbol": "MCX",
+     "name": "Multi Commodity Exchange of India Ltd.",
+     "mcap_cr": 101551,
+     "score": 75.0,
+     "quarter": "Sep 2026 (Q2 FY27)",
+     "quarter_end": "2026-09-30",
+     "reasons": [
+      "Revenue +114% YoY",
+      "EBITDA +142% YoY",
+      "PAT +124% YoY",
+      "EBITDA margin 73.4% to 82.8%",
+      "Debt/Equity 0.0"
+     ],
+     "result": {
+      "revenue": {
+       "cur": 799.7,
+       "prev": 702.0,
+       "yago": 373.2,
+       "qoq": 13.9,
+       "yoy": 114.3
+      },
+      "ebitda": {
+       "cur": 662.2,
+       "prev": 544.0,
+       "yago": 273.8,
+       "qoq": 21.7,
+       "yoy": 141.9
+      },
+      "pat": {
+       "cur": 454.6,
+       "prev": 413.4,
+       "yago": 203.2,
+       "qoq": 9.9,
+       "yoy": 123.7
+      },
+      "margin_cur": 82.8,
+      "margin_yago": 73.4
+     },
+     "balance": {
+      "debt": 9.1,
+      "cash": 450.4,
+      "equity": 3512.0,
+      "de": 0.0,
+      "ocf": null
+     },
+     "announcements": [
+      {
+       "date": "30-Jun-201",
+       "title": "News Verification",
+       "text": "The Exchange has sought clarification from Multi Commodity Exchange of India Limited, with respect to recent news item captioned \"CME Group may pick up stake in MCX\". The Exchange, in order to verify the accuracy or otherwise of the information reported in the media and to inform the market place so that the interest of the investors is safeguarded, had written to the company. The company has submitted its response.",
+       "link": "https://nsearchives.nseindia.in/corporate/MCX_6317_reply_30062016120659.zip"
+      },
+      {
+       "date": "10-Sep-201",
+       "title": "Spurt in Volume",
+       "text": "Spurt in Volume : Substantial increase in trading volumes have been observed in Multi Commodity Exchange of India Limited.. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Multi Commodity Exchange of India Limited has vide its letter inter-alia stated, \"With regards to increase in volume / price, the Company would not like to speculate nor would like to comment on the increase in the volume / price in the recent past, as in our opinion there are no material information which may have a bearing on the price / volume in the scrip.\"",
+       "link": "-"
+      },
+      {
+       "date": "09-May-201",
+       "title": "News Verification",
+       "text": "News Verification : The media had reports that Multi Commodity Exchange of India Limited is planning to sell its stake in Dubai Gold and Commodity Exchange(DGCX). The Exchange, in order to verify the accuracy or otherwise of the information reported in the media and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Multi Commodity Exchange of India Limited has vide its letter inter-alia stated, \"As a policy of the Company, we would not like to comment on rumours which are speculative in nature. Hence, we refrain from commenting on the said news article. As a responsible Corporate, we would like to assure you that the Company will at all times adhere to the compliance requirement in terms of the Listing Agreement in the larger interest of the shareholders and as best corporate governance practices.\"",
+       "link": "-"
+      }
+     ]
+    },
+    {
      "symbol": "SCI",
      "name": "Shipping Corporation of India Ltd.",
-     "mcap_cr": 11769,
+     "mcap_cr": 11872,
      "score": 72.8,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -152,7 +219,7 @@
     {
      "symbol": "BHEL",
      "name": "Bharat Heavy Electricals Ltd.",
-     "mcap_cr": 152915,
+     "mcap_cr": 155422,
      "score": 72.4,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -225,7 +292,7 @@
     {
      "symbol": "CPPLUS",
      "name": "Aditya Infotech Ltd.",
-     "mcap_cr": 53402,
+     "mcap_cr": 52417,
      "score": 72.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -298,7 +365,7 @@
     {
      "symbol": "DEEPAKNTR",
      "name": "Deepak Nitrite Ltd.",
-     "mcap_cr": 21084,
+     "mcap_cr": 20931,
      "score": 70.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -371,7 +438,7 @@
     {
      "symbol": "SIGNATURE",
      "name": "Signatureglobal (India) Ltd.",
-     "mcap_cr": 12192,
+     "mcap_cr": 12118,
      "score": 70.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -444,7 +511,7 @@
     {
      "symbol": "DIVISLAB",
      "name": "Divi's Laboratories Ltd.",
-     "mcap_cr": 320925,
+     "mcap_cr": 322120,
      "score": 68.1,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -517,7 +584,7 @@
     {
      "symbol": "OBEROIRLTY",
      "name": "Oberoi Realty Ltd.",
-     "mcap_cr": 71295,
+     "mcap_cr": 71157,
      "score": 67.9,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -588,148 +655,75 @@
      ]
     },
     {
-     "symbol": "GESHIP",
-     "name": "Great Eastern Shipping Co. Ltd.",
-     "mcap_cr": 21638,
-     "score": 66.7,
+     "symbol": "TDPOWERSYS",
+     "name": "TD Power Systems Ltd.",
+     "mcap_cr": 21772,
+     "score": 67.6,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
      "reasons": [
-      "Revenue +47% YoY",
-      "EBITDA +104% YoY",
-      "PAT +118% YoY",
-      "EBITDA margin 51.9% to 72.0%",
-      "Debt/Equity 0.04"
+      "Revenue +126% YoY",
+      "EBITDA +142% YoY",
+      "PAT +147% YoY",
+      "EBITDA margin 19.6% to 20.9%",
+      "Debt/Equity 0.0"
      ],
      "result": {
       "revenue": {
-       "cur": 1824.4,
-       "prev": 2005.4,
-       "yago": 1241.8,
-       "qoq": -9.0,
-       "yoy": 46.9
+       "cur": 841.3,
+       "prev": 640.1,
+       "yago": 371.9,
+       "qoq": 31.4,
+       "yoy": 126.2
       },
       "ebitda": {
-       "cur": 1313.8,
-       "prev": 1384.7,
-       "yago": 644.3,
-       "qoq": -5.1,
-       "yoy": 103.9
+       "cur": 175.8,
+       "prev": 124.3,
+       "yago": 72.8,
+       "qoq": 41.5,
+       "yoy": 141.5
       },
       "pat": {
-       "cur": 1269.2,
-       "prev": 1308.8,
-       "yago": 581.4,
-       "qoq": -3.0,
-       "yoy": 118.3
+       "cur": 123.7,
+       "prev": 86.3,
+       "yago": 50.1,
+       "qoq": 43.4,
+       "yoy": 147.1
       },
-      "margin_cur": 72.0,
-      "margin_yago": 51.9
+      "margin_cur": 20.9,
+      "margin_yago": 19.6
      },
      "balance": {
-      "debt": 832.9,
-      "cash": 4842.1,
-      "equity": 18932.4,
-      "de": 0.04,
+      "debt": 0.0,
+      "cash": 288.9,
+      "equity": 1339.6,
+      "de": 0.0,
       "ocf": null
      },
      "announcements": [
       {
-       "date": "30-Nov-202",
-       "title": "Press Release",
-       "text": "The Great Eastern Shipping Company Limited has informed the Exchange regarding a press release dated November 30, 2026, titled \"GE Shipping takes delivery of 2019 built Kamsarmax Dry Bulk Carrier  Jag Apurva \".",
-       "link": "https://nsearchives.nseindia.in/corporate/GESHIP_30112026124529_prtobefiled.pdf"
-      },
-      {
-       "date": "16-Nov-202",
+       "date": "19-Nov-202",
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "The Great Eastern Shipping Company Limited has informed the Exchange about Transcript",
-       "link": "https://nsearchives.nseindia.in/corporate/GESHIP_16112026105803_earningscalltranscript.pdf"
+       "text": "TD Power Systems Limited has informed the Exchange about Transcript",
+       "link": "https://nsearchives.nseindia.in/corporate/TDPOWERSYS_19112026173453_CL_-_Transcript_-_sg.pdf"
       },
       {
-       "date": "11-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "The Great Eastern Shipping Company Limited has informed the Exchange about Link of Recording",
-       "link": "https://nsearchives.nseindia.in/corporate/GESHIP_11112026213825_earningcallrecording_Signed.pdf"
+       "date": "13-Nov-202",
+       "title": "Copy of Newspaper Publication",
+       "text": "TD Power Systems Limited has informed the Exchange about Copy of Newspaper Publication of financial results for the quarter and half year ended September 30, 2026",
+       "link": "https://nsearchives.nseindia.in/corporate/TDPOWERSYS_13112026152712_Newspaper_intimation_-_sg.pdf"
       },
-      {
-       "date": "09-Nov-202",
-       "title": "Investor Presentation",
-       "text": "The Great Eastern Shipping Company Limited has informed the Exchange about Investor Presentation",
-       "link": "https://nsearchives.nseindia.in/corporate/GESHIP_09112026155159_investorpresentation_signed.pdf"
-      }
-     ]
-    },
-    {
-     "symbol": "ASTERDM",
-     "name": "Aster DM Quality Care Ltd.",
-     "mcap_cr": 65187,
-     "score": 65.8,
-     "quarter": "Sep 2026 (Q2 FY27)",
-     "quarter_end": "2026-09-30",
-     "reasons": [
-      "Revenue +162% YoY",
-      "EBITDA +199% YoY",
-      "PAT +206% YoY",
-      "EBITDA margin 21.4% to 24.3%",
-      "Debt/Equity 0.76"
-     ],
-     "result": {
-      "revenue": {
-       "cur": 2829.2,
-       "prev": 1310.7,
-       "yago": 1077.9,
-       "qoq": 115.9,
-       "yoy": 162.5
-      },
-      "ebitda": {
-       "cur": 688.0,
-       "prev": 178.6,
-       "yago": 230.4,
-       "qoq": 285.3,
-       "yoy": 198.6
-      },
-      "pat": {
-       "cur": 262.0,
-       "prev": 16.1,
-       "yago": 85.5,
-       "qoq": 1531.5,
-       "yoy": 206.4
-      },
-      "margin_cur": 24.3,
-      "margin_yago": 21.4
-     },
-     "balance": {
-      "debt": 5940.4,
-      "cash": 776.1,
-      "equity": 7790.4,
-      "de": 0.76,
-      "ocf": null
-     },
-     "announcements": [
       {
        "date": "13-Nov-202",
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Aster DM Quality Care Limited has informed the Exchange about Transcript",
-       "link": "https://nsearchives.nseindia.in/corporate/ASTERDM2_13112026182415_SEintimationTranscriptsigned.pdf"
+       "text": "TD Power Systems Limited has informed the Exchange about Link of Recording",
+       "link": "https://nsearchives.nseindia.in/corporate/TDPOWERSYS_13112026134614_CL_letter-Audio_recording_-_SG.pdf"
       },
       {
-       "date": "08-Nov-202",
-       "title": "Copy of Newspaper Publication",
-       "text": "Aster DM Quality Care Limited has informed the Exchange about Copy of Newspaper Publication regarding unaudited financial results for the quarter and half year ended 30 September 2026",
-       "link": "https://nsearchives.nseindia.in/corporate/ASTERDM2_08112026135328_Intimations.pdf"
-      },
-      {
-       "date": "06-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Aster DM Quality Care Limited has informed the Exchange about Link of Recording",
-       "link": "https://nsearchives.nseindia.in/corporate/ASTERDM2_06112026233857_Earning_Call_recording_s.pdf"
-      },
-      {
-       "date": "06-Nov-202",
-       "title": "Outcome of Board Meeting",
-       "text": "Aster DM Quality Care Limited has informed the Exchange regarding Outcome of Board Meeting held on November 06, 2026.",
-       "link": "https://nsearchives.nseindia.in/corporate/ASTERDM2_06112026193525_Outcomesigned.pdf"
+       "date": "12-Nov-202",
+       "title": "Investor Presentation",
+       "text": "TD Power Systems Limited has informed the Exchange about Investor Presentation",
+       "link": "https://nsearchives.nseindia.in/corporate/TDPOWERSYS_12112026180519_Investor_Presentation_-_sg.pdf"
       }
      ]
     }
@@ -738,7 +732,7 @@
     {
      "symbol": "GLENMARK",
      "name": "Glenmark Pharmaceuticals Ltd.",
-     "mcap_cr": 80996,
+     "mcap_cr": 82268,
      "score": -32.7,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -811,7 +805,7 @@
     {
      "symbol": "NATCOPHARM",
      "name": "NATCO Pharma Ltd.",
-     "mcap_cr": 16015,
+     "mcap_cr": 15814,
      "score": -32.2,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -884,7 +878,7 @@
     {
      "symbol": "HBLENGINE",
      "name": "HBL Engineering Ltd.",
-     "mcap_cr": 20733,
+     "mcap_cr": 20867,
      "score": -32.2,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -957,7 +951,7 @@
     {
      "symbol": "WHIRLPOOL",
      "name": "Whirlpool of India Ltd.",
-     "mcap_cr": 10326,
+     "mcap_cr": 10296,
      "score": -30.8,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1030,7 +1024,7 @@
     {
      "symbol": "COHANCE",
      "name": "Cohance Lifesciences Ltd.",
-     "mcap_cr": 19213,
+     "mcap_cr": 19055,
      "score": -28.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1103,7 +1097,7 @@
     {
      "symbol": "GODFRYPHLP",
      "name": "Godfrey Phillips India Ltd.",
-     "mcap_cr": 29573,
+     "mcap_cr": 29214,
      "score": -27.4,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1176,7 +1170,7 @@
     {
      "symbol": "PIIND",
      "name": "PI Industries Ltd.",
-     "mcap_cr": 25233,
+     "mcap_cr": 25335,
      "score": -27.3,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1221,6 +1215,12 @@
      },
      "announcements": [
       {
+       "date": "01-Dec-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "PI Industries Limited has informed the Exchange about Update on Intimation filed under Regulation 30(6) of SEBI (LODR) Regulations, 2015 regarding interaction with Analysts/lnvestor(s)",
+       "link": "https://nsearchives.nseindia.in/corporate/PIIND_01122026182115_Intimation-_Investor_call_01122026.pdf"
+      },
+      {
        "date": "30-Nov-202",
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
        "text": "PI Industries Limited has informed the Exchange about Schedule of meet with Trust Mutual Fund",
@@ -1237,19 +1237,13 @@
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
        "text": "PI Industries Limited has informed the Exchange about Schedule of meet with ICICI Securities PMS",
        "link": "https://nsearchives.nseindia.in/corporate/PIIND_27112026170851_Intimation-_Investor_call_26112026.pdf"
-      },
-      {
-       "date": "27-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "PI Industries Limited has informed the Exchange about Schedule of meet with Analysts/ Investor(s)",
-       "link": "https://nsearchives.nseindia.in/corporate/PIIND_27112026170431_Intimation-_Investor_call_26112026.pdf"
       }
      ]
     },
     {
      "symbol": "NEULANDLAB",
      "name": "Neuland Laboratories Ltd.",
-     "mcap_cr": 27142,
+     "mcap_cr": 27289,
      "score": -26.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1322,7 +1316,7 @@
     {
      "symbol": "ACC",
      "name": "ACC Ltd.",
-     "mcap_cr": 23571,
+     "mcap_cr": 23269,
      "score": -26.3,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1395,7 +1389,7 @@
     {
      "symbol": "TRITURBINE",
      "name": "Triveni Turbine Ltd.",
-     "mcap_cr": 14727,
+     "mcap_cr": 14714,
      "score": -24.7,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1466,7 +1460,7 @@
      ]
     }
    ],
-   "count": 463
+   "count": 462
   }
  }
 }
