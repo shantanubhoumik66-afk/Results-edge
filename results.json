@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02T03:31:41.390060Z",
+ "updated": "2026-12-03T08:14:52.370580Z",
  "quarters": {
   "Sep 2026 (Q2 FY27)": {
    "good": [
     {
      "symbol": "HINDZINC",
      "name": "Hindustan Zinc Ltd.",
-     "mcap_cr": 229900,
+     "mcap_cr": 232287,
      "score": 75.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -51,6 +51,12 @@
      },
      "announcements": [
       {
+       "date": "03-Dec-202",
+       "title": "Press Release",
+       "text": "Hindustan Zinc Limited has informed the Exchange regarding a press release dated December 03, 2026, titled \"Hindustan Zinc Limited has been recognised on the CDP  A List  for Climate Change, reinforcing its global ESG leadership\".",
+       "link": "https://nsearchives.nseindia.in/corporate/HINDZINCNSE_03122026101549_SEIntimation03122026.pdf"
+      },
+      {
        "date": "26-Nov-202",
        "title": "Press Release",
        "text": "Hindustan Zinc Limited has informed the Exchange regarding a press release dated November 26, 2026, titled \"Hindustan Zinc Limited has collaborated with IIT Madras to advance Zinc-Air Battery Technology for next-generation electric mobility\".",
@@ -67,19 +73,13 @@
        "title": "Press Release",
        "text": "Hindustan Zinc Limited has informed the Exchange regarding a press release dated November 17, 2026, titled \"Hindustan Zinc to be World s Largest Zinc & Silver Producer with Rs. 80,000 crore expansion\".",
        "link": "https://nsearchives.nseindia.in/corporate/HINDZINCNSE_17112026143223_FinalSEIntimation.pdf"
-      },
-      {
-       "date": "16-Nov-202",
-       "title": "Investor Presentation",
-       "text": "Hindustan Zinc Limited has informed the Exchange about Investor Presentation",
-       "link": "https://nsearchives.nseindia.in/corporate/HINDZINCNSE_16112026140912_FinalSEOutcome.pdf"
       }
      ]
     },
     {
      "symbol": "MCX",
      "name": "Multi Commodity Exchange of India Ltd.",
-     "mcap_cr": 101551,
+     "mcap_cr": 103651,
      "score": 75.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -146,7 +146,7 @@
     {
      "symbol": "SCI",
      "name": "Shipping Corporation of India Ltd.",
-     "mcap_cr": 11872,
+     "mcap_cr": 11641,
      "score": 72.8,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -219,7 +219,7 @@
     {
      "symbol": "BHEL",
      "name": "Bharat Heavy Electricals Ltd.",
-     "mcap_cr": 155422,
+     "mcap_cr": 154952,
      "score": 72.4,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -292,7 +292,7 @@
     {
      "symbol": "CPPLUS",
      "name": "Aditya Infotech Ltd.",
-     "mcap_cr": 52417,
+     "mcap_cr": 53186,
      "score": 72.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -365,7 +365,7 @@
     {
      "symbol": "DEEPAKNTR",
      "name": "Deepak Nitrite Ltd.",
-     "mcap_cr": 20931,
+     "mcap_cr": 21832,
      "score": 70.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -410,6 +410,12 @@
      },
      "announcements": [
       {
+       "date": "02-Dec-202",
+       "title": "General Updates",
+       "text": "Deepak Nitrite Limited has informed the Exchange about General Updates - Investor Presentation",
+       "link": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_02122026213702_Deepak_Nitrite_Corporate_Deck_Nov-26-F.pdf"
+      },
+      {
        "date": "04-Nov-202",
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
        "text": "Deepak Nitrite Limited has informed the Exchange about Transcript",
@@ -426,19 +432,13 @@
        "title": "General Updates",
        "text": "Deepak Nitrite Limited has informed the Exchange about General Updates- Q2 & H1 FY2027 Results Presentation",
        "link": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_29102026221311_DNL_-_Q2_FY27_Results_Presentation_V2.pdf"
-      },
-      {
-       "date": "29-Oct-202",
-       "title": "Outcome of Board Meeting",
-       "text": "Deepak Nitrite Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-       "link": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_29102026183918_NSE-29-10-2026-bm-ufr.pdf"
       }
      ]
     },
     {
      "symbol": "SIGNATURE",
      "name": "Signatureglobal (India) Ltd.",
-     "mcap_cr": 12118,
+     "mcap_cr": 12046,
      "score": 70.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -511,7 +511,7 @@
     {
      "symbol": "DIVISLAB",
      "name": "Divi's Laboratories Ltd.",
-     "mcap_cr": 322120,
+     "mcap_cr": 332499,
      "score": 68.1,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -584,7 +584,7 @@
     {
      "symbol": "OBEROIRLTY",
      "name": "Oberoi Realty Ltd.",
-     "mcap_cr": 71157,
+     "mcap_cr": 69084,
      "score": 67.9,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -657,7 +657,7 @@
     {
      "symbol": "TDPOWERSYS",
      "name": "TD Power Systems Ltd.",
-     "mcap_cr": 21772,
+     "mcap_cr": 21929,
      "score": 67.6,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -702,6 +702,18 @@
      },
      "announcements": [
       {
+       "date": "02-Dec-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "TD Power Systems Limited has informed the Exchange about Schedule of Analyst / Investor Meet",
+       "link": "https://nsearchives.nseindia.in/corporate/TDPOWERSYS_02122026160127_Cover_Letter-SG123456789.pdf"
+      },
+      {
+       "date": "02-Dec-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "TD Power Systems Limited has informed the Exchange about Schedule of Analyst / Investor Meet",
+       "link": "https://nsearchives.nseindia.in/corporate/TDPOWERSYS_02122026160151_Cover_Letter-SG123456789.pdf"
+      },
+      {
        "date": "19-Nov-202",
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
        "text": "TD Power Systems Limited has informed the Exchange about Transcript",
@@ -712,18 +724,6 @@
        "title": "Copy of Newspaper Publication",
        "text": "TD Power Systems Limited has informed the Exchange about Copy of Newspaper Publication of financial results for the quarter and half year ended September 30, 2026",
        "link": "https://nsearchives.nseindia.in/corporate/TDPOWERSYS_13112026152712_Newspaper_intimation_-_sg.pdf"
-      },
-      {
-       "date": "13-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "TD Power Systems Limited has informed the Exchange about Link of Recording",
-       "link": "https://nsearchives.nseindia.in/corporate/TDPOWERSYS_13112026134614_CL_letter-Audio_recording_-_SG.pdf"
-      },
-      {
-       "date": "12-Nov-202",
-       "title": "Investor Presentation",
-       "text": "TD Power Systems Limited has informed the Exchange about Investor Presentation",
-       "link": "https://nsearchives.nseindia.in/corporate/TDPOWERSYS_12112026180519_Investor_Presentation_-_sg.pdf"
       }
      ]
     }
@@ -732,7 +732,7 @@
     {
      "symbol": "GLENMARK",
      "name": "Glenmark Pharmaceuticals Ltd.",
-     "mcap_cr": 82268,
+     "mcap_cr": 82805,
      "score": -32.7,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -805,7 +805,7 @@
     {
      "symbol": "NATCOPHARM",
      "name": "NATCO Pharma Ltd.",
-     "mcap_cr": 15814,
+     "mcap_cr": 15894,
      "score": -32.2,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -878,7 +878,7 @@
     {
      "symbol": "HBLENGINE",
      "name": "HBL Engineering Ltd.",
-     "mcap_cr": 20867,
+     "mcap_cr": 20593,
      "score": -32.2,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -951,7 +951,7 @@
     {
      "symbol": "WHIRLPOOL",
      "name": "Whirlpool of India Ltd.",
-     "mcap_cr": 10296,
+     "mcap_cr": 10237,
      "score": -30.8,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1024,7 +1024,7 @@
     {
      "symbol": "COHANCE",
      "name": "Cohance Lifesciences Ltd.",
-     "mcap_cr": 19055,
+     "mcap_cr": 19946,
      "score": -28.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1097,7 +1097,7 @@
     {
      "symbol": "GODFRYPHLP",
      "name": "Godfrey Phillips India Ltd.",
-     "mcap_cr": 29214,
+     "mcap_cr": 27570,
      "score": -27.4,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1170,7 +1170,7 @@
     {
      "symbol": "PIIND",
      "name": "PI Industries Ltd.",
-     "mcap_cr": 25335,
+     "mcap_cr": 25035,
      "score": -27.3,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1243,7 +1243,7 @@
     {
      "symbol": "NEULANDLAB",
      "name": "Neuland Laboratories Ltd.",
-     "mcap_cr": 27289,
+     "mcap_cr": 27700,
      "score": -26.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1316,7 +1316,7 @@
     {
      "symbol": "ACC",
      "name": "ACC Ltd.",
-     "mcap_cr": 23269,
+     "mcap_cr": 22672,
      "score": -26.3,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1389,7 +1389,7 @@
     {
      "symbol": "TRITURBINE",
      "name": "Triveni Turbine Ltd.",
-     "mcap_cr": 14714,
+     "mcap_cr": 15137,
      "score": -24.7,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1460,7 +1460,7 @@
      ]
     }
    ],
-   "count": 462
+   "count": 461
   }
  }
 }
