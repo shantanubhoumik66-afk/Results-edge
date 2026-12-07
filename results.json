@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T22:11:10.119549Z",
+ "updated": "2026-12-07T12:07:57.664764Z",
  "quarters": {
   "Sep 2026 (Q2 FY27)": {
    "good": [
     {
      "symbol": "HINDZINC",
      "name": "Hindustan Zinc Ltd.",
-     "mcap_cr": 227364,
+     "mcap_cr": 233576,
      "score": 75.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -79,7 +79,7 @@
     {
      "symbol": "MCX",
      "name": "Multi Commodity Exchange of India Ltd.",
-     "mcap_cr": 104664,
+     "mcap_cr": 103638,
      "score": 75.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -146,7 +146,7 @@
     {
      "symbol": "SCI",
      "name": "Shipping Corporation of India Ltd.",
-     "mcap_cr": 11647,
+     "mcap_cr": 11574,
      "score": 72.8,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -219,7 +219,7 @@
     {
      "symbol": "BHEL",
      "name": "Bharat Heavy Electricals Ltd.",
-     "mcap_cr": 152340,
+     "mcap_cr": 151104,
      "score": 72.4,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -292,7 +292,7 @@
     {
      "symbol": "CPPLUS",
      "name": "Aditya Infotech Ltd.",
-     "mcap_cr": 51450,
+     "mcap_cr": 51838,
      "score": 72.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -365,7 +365,7 @@
     {
      "symbol": "DEEPAKNTR",
      "name": "Deepak Nitrite Ltd.",
-     "mcap_cr": 21774,
+     "mcap_cr": 22008,
      "score": 70.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -438,7 +438,7 @@
     {
      "symbol": "SIGNATURE",
      "name": "Signatureglobal (India) Ltd.",
-     "mcap_cr": 12205,
+     "mcap_cr": 12096,
      "score": 70.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -511,7 +511,7 @@
     {
      "symbol": "DIVISLAB",
      "name": "Divi's Laboratories Ltd.",
-     "mcap_cr": 340888,
+     "mcap_cr": 341791,
      "score": 68.1,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -584,7 +584,7 @@
     {
      "symbol": "OBEROIRLTY",
      "name": "Oberoi Realty Ltd.",
-     "mcap_cr": 70321,
+     "mcap_cr": 69448,
      "score": 67.9,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -657,7 +657,7 @@
     {
      "symbol": "TDPOWERSYS",
      "name": "TD Power Systems Ltd.",
-     "mcap_cr": 21994,
+     "mcap_cr": 21931,
      "score": 67.6,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -732,7 +732,7 @@
     {
      "symbol": "GLENMARK",
      "name": "Glenmark Pharmaceuticals Ltd.",
-     "mcap_cr": 85108,
+     "mcap_cr": 84018,
      "score": -32.7,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -777,6 +777,12 @@
      },
      "announcements": [
       {
+       "date": "07-Dec-202",
+       "title": "Press Release",
+       "text": "Glenmark Pharmaceuticals Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Glenmark Pharmaceuticals Inc., USA Launches Sucralfate Oral Suspension, 1 g/10 mL\".",
+       "link": "https://nsearchives.nseindia.in/corporate/GLENMARK_07122026083836_SEPressRelease07122026.pdf"
+      },
+      {
        "date": "26-Nov-202",
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
        "text": "Glenmark Pharmaceuticals Limited has informed the Exchange about Schedule of meet",
@@ -793,19 +799,13 @@
        "title": "Press Release",
        "text": "Glenmark Pharmaceuticals Limited has informed the Exchange regarding a press release dated November 16, 2026, titled \"Glenmark Pharmaceuticals Inc., USA Launches Authorized Generic of INLYTA\u00ae (axitinib) Tablets, 1 mg and 5 mg\".",
        "link": "https://nsearchives.nseindia.in/corporate/GLENMARK_16112026083849_SE_Press_Release_16112026.pdf"
-      },
-      {
-       "date": "09-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Glenmark Pharmaceuticals Limited has informed the Exchange about Schedule of meet",
-       "link": "https://nsearchives.nseindia.in/corporate/GLENMARK_09112026165036_SE_Investor_Meet.pdf"
       }
      ]
     },
     {
      "symbol": "NATCOPHARM",
      "name": "NATCO Pharma Ltd.",
-     "mcap_cr": 15900,
+     "mcap_cr": 15955,
      "score": -32.2,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -878,7 +878,7 @@
     {
      "symbol": "HBLENGINE",
      "name": "HBL Engineering Ltd.",
-     "mcap_cr": 20271,
+     "mcap_cr": 20389,
      "score": -32.2,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -951,7 +951,7 @@
     {
      "symbol": "WHIRLPOOL",
      "name": "Whirlpool of India Ltd.",
-     "mcap_cr": 10260,
+     "mcap_cr": 10411,
      "score": -30.8,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1024,7 +1024,7 @@
     {
      "symbol": "COHANCE",
      "name": "Cohance Lifesciences Ltd.",
-     "mcap_cr": 19728,
+     "mcap_cr": 21019,
      "score": -28.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1097,7 +1097,7 @@
     {
      "symbol": "GODFRYPHLP",
      "name": "Godfrey Phillips India Ltd.",
-     "mcap_cr": 27763,
+     "mcap_cr": 27639,
      "score": -27.4,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1170,7 +1170,7 @@
     {
      "symbol": "PIIND",
      "name": "PI Industries Ltd.",
-     "mcap_cr": 24528,
+     "mcap_cr": 24622,
      "score": -27.3,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1243,7 +1243,7 @@
     {
      "symbol": "NEULANDLAB",
      "name": "Neuland Laboratories Ltd.",
-     "mcap_cr": 28033,
+     "mcap_cr": 28508,
      "score": -26.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1316,7 +1316,7 @@
     {
      "symbol": "ACC",
      "name": "ACC Ltd.",
-     "mcap_cr": 22390,
+     "mcap_cr": 22275,
      "score": -26.3,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1389,7 +1389,7 @@
     {
      "symbol": "TRITURBINE",
      "name": "Triveni Turbine Ltd.",
-     "mcap_cr": 15247,
+     "mcap_cr": 14611,
      "score": -24.7,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1460,7 +1460,7 @@
      ]
     }
    ],
-   "count": 459
+   "count": 458
   }
  }
 }
