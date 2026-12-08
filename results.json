@@ -1,12 +1,85 @@
 {
- "updated": "2026-12-07T12:07:57.664764Z",
+ "updated": "2026-12-08T03:56:48.814378Z",
  "quarters": {
   "Sep 2026 (Q2 FY27)": {
    "good": [
     {
+     "symbol": "CPPLUS",
+     "name": "Aditya Infotech Ltd.",
+     "mcap_cr": 51838,
+     "score": 75.0,
+     "quarter": "Sep 2026 (Q2 FY27)",
+     "quarter_end": "2026-09-30",
+     "reasons": [
+      "Revenue +90% YoY",
+      "EBITDA +176% YoY",
+      "PAT +165% YoY",
+      "EBITDA margin 12.1% to 17.6%",
+      "Debt/Equity 0.11"
+     ],
+     "result": {
+      "revenue": {
+       "cur": 1746.0,
+       "prev": 1402.4,
+       "yago": 919.6,
+       "qoq": 24.5,
+       "yoy": 89.9
+      },
+      "ebitda": {
+       "cur": 307.0,
+       "prev": 207.8,
+       "yago": 111.1,
+       "qoq": 47.7,
+       "yoy": 176.4
+      },
+      "pat": {
+       "cur": 185.5,
+       "prev": 142.2,
+       "yago": 70.0,
+       "qoq": 30.5,
+       "yoy": 165.1
+      },
+      "margin_cur": 17.6,
+      "margin_yago": 12.1
+     },
+     "balance": {
+      "debt": 417.3,
+      "cash": 1433.9,
+      "equity": 3668.1,
+      "de": 0.11,
+      "ocf": null
+     },
+     "announcements": [
+      {
+       "date": "30-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Aditya Infotech Limited has informed the Exchange about Schedule of Analyst/Investors meet to be held on December 03, 2026",
+       "link": "https://nsearchives.nseindia.in/corporate/CPPLUS_30112026214149_signedifsec.pdf"
+      },
+      {
+       "date": "13-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Aditya Infotech Limited has informed the Exchange about Transcript of Earnings call conducted on November 06, 2026",
+       "link": "https://nsearchives.nseindia.in/corporate/CPPLUS_13112026124021_signedtranscript.pdf"
+      },
+      {
+       "date": "06-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Aditya Infotech Limited has informed the Exchange about Link of Recording and Outcome of Earnings call for quarter and half year ended September 30, 2026",
+       "link": "https://nsearchives.nseindia.in/corporate/CPPLUS_06112026145038_signedoutcome.pdf"
+      },
+      {
+       "date": "06-Nov-202",
+       "title": "Copy of Newspaper Publication",
+       "text": "Aditya Infotech Limited has informed the Exchange about Copy of Newspaper Publication of financial results for the quarter and half year ended September 30, 2026",
+       "link": "https://nsearchives.nseindia.in/corporate/CPPLUS_06112026123636_newspapernov.pdf"
+      }
+     ]
+    },
+    {
      "symbol": "HINDZINC",
      "name": "Hindustan Zinc Ltd.",
-     "mcap_cr": 233576,
+     "mcap_cr": 233893,
      "score": 75.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -79,7 +152,7 @@
     {
      "symbol": "MCX",
      "name": "Multi Commodity Exchange of India Ltd.",
-     "mcap_cr": 103638,
+     "mcap_cr": 103231,
      "score": 75.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -146,7 +219,7 @@
     {
      "symbol": "SCI",
      "name": "Shipping Corporation of India Ltd.",
-     "mcap_cr": 11574,
+     "mcap_cr": 11725,
      "score": 72.8,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -290,82 +363,9 @@
      ]
     },
     {
-     "symbol": "CPPLUS",
-     "name": "Aditya Infotech Ltd.",
-     "mcap_cr": 51838,
-     "score": 72.0,
-     "quarter": "Sep 2026 (Q2 FY27)",
-     "quarter_end": "2026-09-30",
-     "reasons": [
-      "Revenue +90% YoY",
-      "EBITDA +145% YoY",
-      "PAT +165% YoY",
-      "EBITDA margin 12.1% to 15.6%",
-      "Debt/Equity 0.11"
-     ],
-     "result": {
-      "revenue": {
-       "cur": 1746.0,
-       "prev": 1402.4,
-       "yago": 919.6,
-       "qoq": 24.5,
-       "yoy": 89.9
-      },
-      "ebitda": {
-       "cur": 272.6,
-       "prev": 207.8,
-       "yago": 111.1,
-       "qoq": 31.2,
-       "yoy": 145.4
-      },
-      "pat": {
-       "cur": 185.5,
-       "prev": 142.2,
-       "yago": 70.0,
-       "qoq": 30.5,
-       "yoy": 165.1
-      },
-      "margin_cur": 15.6,
-      "margin_yago": 12.1
-     },
-     "balance": {
-      "debt": 417.3,
-      "cash": 1433.9,
-      "equity": 3668.1,
-      "de": 0.11,
-      "ocf": null
-     },
-     "announcements": [
-      {
-       "date": "30-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Aditya Infotech Limited has informed the Exchange about Schedule of Analyst/Investors meet to be held on December 03, 2026",
-       "link": "https://nsearchives.nseindia.in/corporate/CPPLUS_30112026214149_signedifsec.pdf"
-      },
-      {
-       "date": "13-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Aditya Infotech Limited has informed the Exchange about Transcript of Earnings call conducted on November 06, 2026",
-       "link": "https://nsearchives.nseindia.in/corporate/CPPLUS_13112026124021_signedtranscript.pdf"
-      },
-      {
-       "date": "06-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Aditya Infotech Limited has informed the Exchange about Link of Recording and Outcome of Earnings call for quarter and half year ended September 30, 2026",
-       "link": "https://nsearchives.nseindia.in/corporate/CPPLUS_06112026145038_signedoutcome.pdf"
-      },
-      {
-       "date": "06-Nov-202",
-       "title": "Copy of Newspaper Publication",
-       "text": "Aditya Infotech Limited has informed the Exchange about Copy of Newspaper Publication of financial results for the quarter and half year ended September 30, 2026",
-       "link": "https://nsearchives.nseindia.in/corporate/CPPLUS_06112026123636_newspapernov.pdf"
-      }
-     ]
-    },
-    {
      "symbol": "DEEPAKNTR",
      "name": "Deepak Nitrite Ltd.",
-     "mcap_cr": 22008,
+     "mcap_cr": 22083,
      "score": 70.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -438,13 +438,13 @@
     {
      "symbol": "SIGNATURE",
      "name": "Signatureglobal (India) Ltd.",
-     "mcap_cr": 12096,
+     "mcap_cr": 12517,
      "score": 70.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
      "reasons": [
       "Revenue +142% YoY",
-      "EBITDA +419% YoY",
+      "EBITDA +420% YoY",
       "PAT +243% YoY",
       "EBITDA margin -11.9% to 15.7%",
       "Debt/Equity 1.5"
@@ -460,9 +460,9 @@
       "ebitda": {
        "cur": 128.6,
        "prev": 15.0,
-       "yago": -40.4,
+       "yago": -40.2,
        "qoq": 757.3,
-       "yoy": 418.7
+       "yoy": 419.6
       },
       "pat": {
        "cur": 66.9,
@@ -511,7 +511,7 @@
     {
      "symbol": "DIVISLAB",
      "name": "Divi's Laboratories Ltd.",
-     "mcap_cr": 341791,
+     "mcap_cr": 341101,
      "score": 68.1,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -584,7 +584,7 @@
     {
      "symbol": "OBEROIRLTY",
      "name": "Oberoi Realty Ltd.",
-     "mcap_cr": 69448,
+     "mcap_cr": 70273,
      "score": 67.9,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -657,7 +657,7 @@
     {
      "symbol": "TDPOWERSYS",
      "name": "TD Power Systems Ltd.",
-     "mcap_cr": 21931,
+     "mcap_cr": 21979,
      "score": 67.6,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -732,15 +732,15 @@
     {
      "symbol": "GLENMARK",
      "name": "Glenmark Pharmaceuticals Ltd.",
-     "mcap_cr": 84018,
+     "mcap_cr": 84334,
      "score": -32.7,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
      "reasons": [
       "Revenue -31% YoY",
-      "EBITDA -50% YoY",
+      "EBITDA -66% YoY",
       "PAT -57% YoY",
-      "EBITDA margin 19.6% to 14.0%",
+      "EBITDA margin 42.6% to 20.8%",
       "Debt/Equity 0.13"
      ],
      "result": {
@@ -752,11 +752,11 @@
        "yoy": -30.8
       },
       "ebitda": {
-       "cur": 582.5,
+       "cur": 866.3,
        "prev": 870.6,
-       "yago": 1175.1,
-       "qoq": -33.1,
-       "yoy": -50.4
+       "yago": 2560.2,
+       "qoq": -0.5,
+       "yoy": -66.2
       },
       "pat": {
        "cur": 263.8,
@@ -765,8 +765,8 @@
        "qoq": -45.4,
        "yoy": -56.8
       },
-      "margin_cur": 14.0,
-      "margin_yago": 19.6
+      "margin_cur": 20.8,
+      "margin_yago": 42.6
      },
      "balance": {
       "debt": 1407.5,
@@ -803,9 +803,82 @@
      ]
     },
     {
+     "symbol": "SAMMAANCAP",
+     "name": "Sammaan Capital Ltd.",
+     "mcap_cr": 14888,
+     "score": -32.4,
+     "quarter": "Sep 2026 (Q2 FY27)",
+     "quarter_end": "2026-09-30",
+     "reasons": [
+      "Revenue -26% YoY",
+      "EBITDA -37% YoY",
+      "PAT -7% YoY",
+      "EBITDA margin 84.7% to 73.0%",
+      "Debt/Equity 2.39"
+     ],
+     "result": {
+      "revenue": {
+       "cur": 1194.7,
+       "prev": 1136.9,
+       "yago": 1625.9,
+       "qoq": 5.1,
+       "yoy": -26.5
+      },
+      "ebitda": {
+       "cur": 872.4,
+       "prev": 925.9,
+       "yago": 1376.8,
+       "qoq": -5.8,
+       "yoy": -36.6
+      },
+      "pat": {
+       "cur": 312.3,
+       "prev": 243.3,
+       "yago": 334.3,
+       "qoq": 28.4,
+       "yoy": -6.6
+      },
+      "margin_cur": 73.0,
+      "margin_yago": 84.7
+     },
+     "balance": {
+      "debt": 46375.5,
+      "cash": 3593.9,
+      "equity": 19444.6,
+      "de": 2.39,
+      "ocf": null
+     },
+     "announcements": [
+      {
+       "date": "17-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Pursuant to the provisions of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, please find enclosed the transcript of earnings conference call hosted by the Company on November 14, 2026.",
+       "link": "https://nsearchives.nseindia.in/corporate/IHFL_17112026183546_SCL_intimation_Transcript_17Nov26.pdf"
+      },
+      {
+       "date": "15-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "We refer to our intimation dated November 11, 2026, informing about the conference call to be hosted by the Company on November 14, 2026 to discuss the financial results of the Company for the quarter and half-year ended September 30, 2026. In this connection, pursuant to the provisions of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, the Company has uploaded the audio recording of the conference call hosted by it on November 14, 2026, to discuss the financial results of the Company for the quarter and half-year ended September 30, 2026, on its website. For details refer attached PDF.",
+       "link": "https://nsearchives.nseindia.in/corporate/IHFL_15112026113849_SCL_intimation_Audio_recording_link_15November2026.pdf"
+      },
+      {
+       "date": "14-Nov-202",
+       "title": "Press Release",
+       "text": "Please find enclosed a Press Release of the Company, for your information and record.",
+       "link": "https://nsearchives.nseindia.in/corporate/IHFL_14112026123738_SCL_Press_Release_14November2026.pdf"
+      },
+      {
+       "date": "14-Nov-202",
+       "title": "Investor Presentation",
+       "text": "Sammaan Capital Limited has informed the Exchange about Investor Presentation",
+       "link": "https://nsearchives.nseindia.in/corporate/IHFL_14112026115643_SCL_Earnings_Update_14November2026.pdf"
+      }
+     ]
+    },
+    {
      "symbol": "NATCOPHARM",
      "name": "NATCO Pharma Ltd.",
-     "mcap_cr": 15955,
+     "mcap_cr": 16032,
      "score": -32.2,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -878,15 +951,15 @@
     {
      "symbol": "HBLENGINE",
      "name": "HBL Engineering Ltd.",
-     "mcap_cr": 20389,
+     "mcap_cr": 20518,
      "score": -32.2,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
      "reasons": [
       "Revenue -29% YoY",
-      "EBITDA -50% YoY",
+      "EBITDA -55% YoY",
       "PAT -50% YoY",
-      "EBITDA margin 43.8% to 30.4%",
+      "EBITDA margin 45.8% to 28.9%",
       "Debt/Equity 0.02"
      ],
      "result": {
@@ -898,11 +971,11 @@
        "yoy": -28.7
       },
       "ebitda": {
-       "cur": 265.1,
+       "cur": 252.0,
        "prev": 167.3,
-       "yago": 536.0,
-       "qoq": 58.5,
-       "yoy": -50.5
+       "yago": 559.8,
+       "qoq": 50.6,
+       "yoy": -55.0
       },
       "pat": {
        "cur": 192.5,
@@ -911,8 +984,8 @@
        "qoq": 76.5,
        "yoy": -50.3
       },
-      "margin_cur": 30.4,
-      "margin_yago": 43.8
+      "margin_cur": 28.9,
+      "margin_yago": 45.8
      },
      "balance": {
       "debt": 58.3,
@@ -951,7 +1024,7 @@
     {
      "symbol": "WHIRLPOOL",
      "name": "Whirlpool of India Ltd.",
-     "mcap_cr": 10411,
+     "mcap_cr": 10407,
      "score": -30.8,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1024,7 +1097,7 @@
     {
      "symbol": "COHANCE",
      "name": "Cohance Lifesciences Ltd.",
-     "mcap_cr": 21019,
+     "mcap_cr": 20916,
      "score": -28.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1097,7 +1170,7 @@
     {
      "symbol": "GODFRYPHLP",
      "name": "Godfrey Phillips India Ltd.",
-     "mcap_cr": 27639,
+     "mcap_cr": 27748,
      "score": -27.4,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1170,7 +1243,7 @@
     {
      "symbol": "PIIND",
      "name": "PI Industries Ltd.",
-     "mcap_cr": 24622,
+     "mcap_cr": 24934,
      "score": -27.3,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1178,7 +1251,7 @@
       "Revenue -9% YoY",
       "EBITDA -52% YoY",
       "PAT -70% YoY",
-      "EBITDA margin 33.4% to 17.5%",
+      "EBITDA margin 33.8% to 17.8%",
       "Debt/Equity 0.03"
      ],
      "result": {
@@ -1190,11 +1263,11 @@
        "yoy": -9.1
       },
       "ebitda": {
-       "cur": 297.3,
-       "prev": 433.4,
-       "yago": 625.9,
-       "qoq": -31.4,
-       "yoy": -52.5
+       "cur": 303.7,
+       "prev": 438.6,
+       "yago": 633.2,
+       "qoq": -30.8,
+       "yoy": -52.0
       },
       "pat": {
        "cur": 122.2,
@@ -1203,8 +1276,8 @@
        "qoq": -50.0,
        "yoy": -70.1
       },
-      "margin_cur": 17.5,
-      "margin_yago": 33.4
+      "margin_cur": 17.8,
+      "margin_yago": 33.8
      },
      "balance": {
       "debt": 299.6,
@@ -1243,7 +1316,7 @@
     {
      "symbol": "NEULANDLAB",
      "name": "Neuland Laboratories Ltd.",
-     "mcap_cr": 28508,
+     "mcap_cr": 28040,
      "score": -26.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1322,9 +1395,9 @@
      "quarter_end": "2026-09-30",
      "reasons": [
       "Revenue -5% YoY",
-      "EBITDA -59% YoY",
+      "EBITDA -52% YoY",
       "PAT -92% YoY",
-      "EBITDA margin 17.9% to 7.7%",
+      "EBITDA margin 17.9% to 9.0%",
       "Debt/Equity 0.02"
      ],
      "result": {
@@ -1336,11 +1409,11 @@
        "yoy": -5.1
       },
       "ebitda": {
-       "cur": 438.0,
-       "prev": 488.0,
+       "cur": 509.0,
+       "prev": 512.0,
        "yago": 1071.0,
-       "qoq": -10.2,
-       "yoy": -59.1
+       "qoq": -0.6,
+       "yoy": -52.5
       },
       "pat": {
        "cur": 93.0,
@@ -1349,7 +1422,7 @@
        "qoq": -36.7,
        "yoy": -91.7
       },
-      "margin_cur": 7.7,
+      "margin_cur": 9.0,
       "margin_yago": 17.9
      },
      "balance": {
@@ -1385,82 +1458,9 @@
        "link": "https://nsearchives.nseindia.in/corporate/ACC_1_03112026172336_ACC_Transcript_03112026.pdf"
       }
      ]
-    },
-    {
-     "symbol": "TRITURBINE",
-     "name": "Triveni Turbine Ltd.",
-     "mcap_cr": 14611,
-     "score": -24.7,
-     "quarter": "Sep 2026 (Q2 FY27)",
-     "quarter_end": "2026-09-30",
-     "reasons": [
-      "Revenue -3% YoY",
-      "EBITDA -36% YoY",
-      "PAT -42% YoY",
-      "EBITDA margin 26.3% to 17.4%",
-      "Debt/Equity 0.02"
-     ],
-     "result": {
-      "revenue": {
-       "cur": 491.0,
-       "prev": 442.7,
-       "yago": 506.2,
-       "qoq": 10.9,
-       "yoy": -3.0
-      },
-      "ebitda": {
-       "cur": 85.5,
-       "prev": 79.7,
-       "yago": 133.0,
-       "qoq": 7.3,
-       "yoy": -35.7
-      },
-      "pat": {
-       "cur": 53.3,
-       "prev": 51.1,
-       "yago": 91.2,
-       "qoq": 4.3,
-       "yoy": -41.6
-      },
-      "margin_cur": 17.4,
-      "margin_yago": 26.3
-     },
-     "balance": {
-      "debt": 33.5,
-      "cash": 91.7,
-      "equity": 1496.4,
-      "de": 0.02,
-      "ocf": null
-     },
-     "announcements": [
-      {
-       "date": "19-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Triveni Turbine Limited has informed the Exchange about Schedule of meet",
-       "link": "https://nsearchives.nseindia.in/corporate/TRITURBINE_19112026173125_IntimationregardingInvestormeet_26112026.pdf"
-      },
-      {
-       "date": "18-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Triveni Turbine Limited has informed the Exchange about Schedule of meet",
-       "link": "https://nsearchives.nseindia.in/corporate/TRITURBINE_18112026181724_IntimationregardingInvestormeet_23112026.pdf"
-      },
-      {
-       "date": "18-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Triveni Turbine Limited has informed the Exchange about Transcript",
-       "link": "https://nsearchives.nseindia.in/corporate/TRITURBINE_18112026180922_IntimationRegardingTranscript_12112026.pdf"
-      },
-      {
-       "date": "12-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Triveni Turbine Limited has informed the Exchange about Schedule of meet",
-       "link": "https://nsearchives.nseindia.in/corporate/TRITURBINE_12112026175916_IntimationregardingInvestormeet_17112026_sd.pdf"
-      }
-     ]
     }
    ],
-   "count": 458
+   "count": 459
   }
  }
 }
