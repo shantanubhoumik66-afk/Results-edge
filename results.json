@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T19:09:33.134476Z",
+ "updated": "2026-12-09T15:29:11.743818Z",
  "quarters": {
   "Sep 2026 (Q2 FY27)": {
    "good": [
     {
      "symbol": "CPPLUS",
      "name": "Aditya Infotech Ltd.",
-     "mcap_cr": 55506,
+     "mcap_cr": 55553,
      "score": 75.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -51,6 +51,12 @@
      },
      "announcements": [
       {
+       "date": "09-Dec-202",
+       "title": "Outcome of Board Meeting",
+       "text": "Aditya Infotech Limited has informed the Exchange regarding Outcome of Board Meeting held on December 09, 2026.",
+       "link": "https://nsearchives.nseindia.in/corporate/CPPLUS_09122026171235_seintimation.pdf"
+      },
+      {
        "date": "08-Dec-202",
        "title": "Press Release",
        "text": "Aditya Infotech Limited has informed the Exchange regarding a press release dated December 08, 2026.",
@@ -67,19 +73,13 @@
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
        "text": "Aditya Infotech Limited has informed the Exchange about Transcript of Earnings call conducted on November 06, 2026",
        "link": "https://nsearchives.nseindia.in/corporate/CPPLUS_13112026124021_signedtranscript.pdf"
-      },
-      {
-       "date": "06-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Aditya Infotech Limited has informed the Exchange about Link of Recording and Outcome of Earnings call for quarter and half year ended September 30, 2026",
-       "link": "https://nsearchives.nseindia.in/corporate/CPPLUS_06112026145038_signedoutcome.pdf"
       }
      ]
     },
     {
      "symbol": "HINDZINC",
      "name": "Hindustan Zinc Ltd.",
-     "mcap_cr": 231674,
+     "mcap_cr": 234928,
      "score": 75.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -152,7 +152,7 @@
     {
      "symbol": "MCX",
      "name": "Multi Commodity Exchange of India Ltd.",
-     "mcap_cr": 104758,
+     "mcap_cr": 105544,
      "score": 75.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -219,7 +219,7 @@
     {
      "symbol": "SCI",
      "name": "Shipping Corporation of India Ltd.",
-     "mcap_cr": 11537,
+     "mcap_cr": 11789,
      "score": 72.8,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -292,7 +292,7 @@
     {
      "symbol": "BHEL",
      "name": "Bharat Heavy Electricals Ltd.",
-     "mcap_cr": 152097,
+     "mcap_cr": 149293,
      "score": 72.4,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -365,7 +365,7 @@
     {
      "symbol": "DEEPAKNTR",
      "name": "Deepak Nitrite Ltd.",
-     "mcap_cr": 22201,
+     "mcap_cr": 22308,
      "score": 70.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -438,7 +438,7 @@
     {
      "symbol": "SIGNATURE",
      "name": "Signatureglobal (India) Ltd.",
-     "mcap_cr": 12696,
+     "mcap_cr": 12548,
      "score": 70.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -511,7 +511,7 @@
     {
      "symbol": "DIVISLAB",
      "name": "Divi's Laboratories Ltd.",
-     "mcap_cr": 337278,
+     "mcap_cr": 335234,
      "score": 68.1,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -584,7 +584,7 @@
     {
      "symbol": "OBEROIRLTY",
      "name": "Oberoi Realty Ltd.",
-     "mcap_cr": 69983,
+     "mcap_cr": 68866,
      "score": 67.9,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -657,7 +657,7 @@
     {
      "symbol": "TDPOWERSYS",
      "name": "TD Power Systems Ltd.",
-     "mcap_cr": 22092,
+     "mcap_cr": 21947,
      "score": 67.6,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -732,7 +732,7 @@
     {
      "symbol": "GLENMARK",
      "name": "Glenmark Pharmaceuticals Ltd.",
-     "mcap_cr": 84241,
+     "mcap_cr": 86304,
      "score": -32.7,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -805,7 +805,7 @@
     {
      "symbol": "SAMMAANCAP",
      "name": "Sammaan Capital Ltd.",
-     "mcap_cr": 14717,
+     "mcap_cr": 15991,
      "score": -32.4,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -850,6 +850,12 @@
      },
      "announcements": [
       {
+       "date": "09-Dec-202",
+       "title": "Spurt in Volume",
+       "text": "Significant increase in volume has been observed in Sammaan Capital Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
+       "link": "-"
+      },
+      {
        "date": "17-Nov-202",
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
        "text": "Pursuant to the provisions of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, please find enclosed the transcript of earnings conference call hosted by the Company on November 14, 2026.",
@@ -866,19 +872,13 @@
        "title": "Press Release",
        "text": "Please find enclosed a Press Release of the Company, for your information and record.",
        "link": "https://nsearchives.nseindia.in/corporate/IHFL_14112026123738_SCL_Press_Release_14November2026.pdf"
-      },
-      {
-       "date": "14-Nov-202",
-       "title": "Investor Presentation",
-       "text": "Sammaan Capital Limited has informed the Exchange about Investor Presentation",
-       "link": "https://nsearchives.nseindia.in/corporate/IHFL_14112026115643_SCL_Earnings_Update_14November2026.pdf"
       }
      ]
     },
     {
      "symbol": "NATCOPHARM",
      "name": "NATCO Pharma Ltd.",
-     "mcap_cr": 16030,
+     "mcap_cr": 16221,
      "score": -32.2,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -951,7 +951,7 @@
     {
      "symbol": "HBLENGINE",
      "name": "HBL Engineering Ltd.",
-     "mcap_cr": 20364,
+     "mcap_cr": 20406,
      "score": -32.2,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1024,7 +1024,7 @@
     {
      "symbol": "WHIRLPOOL",
      "name": "Whirlpool of India Ltd.",
-     "mcap_cr": 10264,
+     "mcap_cr": 10232,
      "score": -30.8,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1097,7 +1097,7 @@
     {
      "symbol": "COHANCE",
      "name": "Cohance Lifesciences Ltd.",
-     "mcap_cr": 21341,
+     "mcap_cr": 21892,
      "score": -28.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1170,7 +1170,7 @@
     {
      "symbol": "GODFRYPHLP",
      "name": "Godfrey Phillips India Ltd.",
-     "mcap_cr": 27467,
+     "mcap_cr": 27444,
      "score": -27.4,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1243,7 +1243,7 @@
     {
      "symbol": "PIIND",
      "name": "PI Industries Ltd.",
-     "mcap_cr": 25092,
+     "mcap_cr": 24322,
      "score": -27.3,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1316,7 +1316,7 @@
     {
      "symbol": "NEULANDLAB",
      "name": "Neuland Laboratories Ltd.",
-     "mcap_cr": 27918,
+     "mcap_cr": 27738,
      "score": -26.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1389,7 +1389,7 @@
     {
      "symbol": "ACC",
      "name": "ACC Ltd.",
-     "mcap_cr": 22529,
+     "mcap_cr": 22204,
      "score": -26.3,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1460,7 +1460,7 @@
      ]
     }
    ],
-   "count": 458
+   "count": 459
   }
  }
 }
