@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T17:20:37.819879Z",
+ "updated": "2026-12-11T18:44:39.698631Z",
  "quarters": {
   "Sep 2026 (Q2 FY27)": {
    "good": [
     {
      "symbol": "CPPLUS",
      "name": "Aditya Infotech Ltd.",
-     "mcap_cr": 54208,
+     "mcap_cr": 52864,
      "score": 75.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -79,7 +79,7 @@
     {
      "symbol": "HINDZINC",
      "name": "Hindustan Zinc Ltd.",
-     "mcap_cr": 228590,
+     "mcap_cr": 228569,
      "score": 75.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -152,7 +152,7 @@
     {
      "symbol": "MCX",
      "name": "Multi Commodity Exchange of India Ltd.",
-     "mcap_cr": 104351,
+     "mcap_cr": 104516,
      "score": 75.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -219,7 +219,7 @@
     {
      "symbol": "SCI",
      "name": "Shipping Corporation of India Ltd.",
-     "mcap_cr": 11594,
+     "mcap_cr": 11406,
      "score": 72.8,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -292,7 +292,7 @@
     {
      "symbol": "BHEL",
      "name": "Bharat Heavy Electricals Ltd.",
-     "mcap_cr": 149485,
+     "mcap_cr": 151034,
      "score": 72.4,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -337,6 +337,18 @@
      },
      "announcements": [
       {
+       "date": "11-Dec-202",
+       "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+       "text": "Bharat Heavy Electricals Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+       "link": "https://nsearchives.nseindia.in/corporate/BHEL_11122026154225_jindal11122026.pdf"
+      },
+      {
+       "date": "11-Dec-202",
+       "title": "Bagging/Receiving of orders/contracts",
+       "text": "Bharat Heavy Electricals Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+       "link": "https://nsearchives.nseindia.in/corporate/BHEL_11122026152149_order-io-nigeria11122026.pdf"
+      },
+      {
        "date": "11-Nov-202",
        "title": "Bagging/Receiving of orders/contracts",
        "text": "Bharat Heavy Electricals Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
@@ -347,25 +359,13 @@
        "title": "Action(s) taken or orders passed",
        "text": "Bharat Heavy Electricals Limited has informed the Exchange about Adjudication Order passed u/s 73 of CGST Act/ TGST Act, 2017",
        "link": "https://nsearchives.nseindia.in/corporate/BHEL_09112026170052_HYDfine09112026.pdf"
-      },
-      {
-       "date": "07-Nov-202",
-       "title": "Bagging/Receiving of orders/contracts",
-       "text": "Bharat Heavy Electricals Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-       "link": "https://nsearchives.nseindia.in/corporate/BHEL_07112026125946_orderpgil07112026.pdf"
-      },
-      {
-       "date": "04-Nov-202",
-       "title": "Bagging/Receiving of orders/contracts",
-       "text": "Bharat Heavy Electricals Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-       "link": "https://nsearchives.nseindia.in/corporate/BHEL_04112026085754_APLorder04112026.pdf"
       }
      ]
     },
     {
      "symbol": "DEEPAKNTR",
      "name": "Deepak Nitrite Ltd.",
-     "mcap_cr": 21659,
+     "mcap_cr": 21912,
      "score": 70.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -438,7 +438,7 @@
     {
      "symbol": "SIGNATURE",
      "name": "Signatureglobal (India) Ltd.",
-     "mcap_cr": 12595,
+     "mcap_cr": 12293,
      "score": 70.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -483,6 +483,12 @@
      },
      "announcements": [
       {
+       "date": "11-Dec-202",
+       "title": "Outcome of Board Meeting",
+       "text": "Signatureglobal (India) Limited has informed the Exchange regarding Outcome of Board Meeting held on December 11, 2026.",
+       "link": "https://nsearchives.nseindia.in/corporate/SGLOBAL_11122026184139_bmoutcomesigned.pdf"
+      },
+      {
        "date": "10-Dec-202",
        "title": "Press Release",
        "text": "Signatureglobal (India) Limited has informed the Exchange regarding a press release dated December 10, 2026, titled \"Signature Global Enters Delhi, Emerges as Successful Bidder for approx. 190 Acres primarily in West Delhi L-zone Land, Bang on UER II, for INR 1,284 crore\".",
@@ -499,19 +505,13 @@
        "title": "Press Release",
        "text": "Signatureglobal (India) Limited has informed the Exchange regarding a press release dated November 23, 2026, titled \"Signature Global s GRESB Score Rises to 97.8, Securing 12th Position Globally Among Residential Peers\".",
        "link": "https://nsearchives.nseindia.in/corporate/SGLOBAL_23112026111556_coveringpressreleasesign.pdf"
-      },
-      {
-       "date": "17-Nov-202",
-       "title": "Press Release",
-       "text": "Signatureglobal (India) Limited has informed the Exchange regarding a press release dated November 17, 2026, titled \"Signature Global Emerges as Successful Bidder for 475 Acres of Land in MMR Through a Consortium Led by Its Subsidiary\".",
-       "link": "https://nsearchives.nseindia.in/corporate/SGLOBAL_17112026173035_reg30finalsigned.pdf"
       }
      ]
     },
     {
      "symbol": "DIVISLAB",
      "name": "Divi's Laboratories Ltd.",
-     "mcap_cr": 338021,
+     "mcap_cr": 337703,
      "score": 68.1,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -584,7 +584,7 @@
     {
      "symbol": "OBEROIRLTY",
      "name": "Oberoi Realty Ltd.",
-     "mcap_cr": 67881,
+     "mcap_cr": 68648,
      "score": 67.9,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -657,7 +657,7 @@
     {
      "symbol": "TDPOWERSYS",
      "name": "TD Power Systems Ltd.",
-     "mcap_cr": 21245,
+     "mcap_cr": 21037,
      "score": 67.6,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -732,7 +732,7 @@
     {
      "symbol": "GLENMARK",
      "name": "Glenmark Pharmaceuticals Ltd.",
-     "mcap_cr": 84385,
+     "mcap_cr": 85221,
      "score": -32.7,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -805,7 +805,7 @@
     {
      "symbol": "SAMMAANCAP",
      "name": "Sammaan Capital Ltd.",
-     "mcap_cr": 15642,
+     "mcap_cr": 15922,
      "score": -32.4,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -878,7 +878,7 @@
     {
      "symbol": "NATCOPHARM",
      "name": "NATCO Pharma Ltd.",
-     "mcap_cr": 15939,
+     "mcap_cr": 15868,
      "score": -32.2,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -951,7 +951,7 @@
     {
      "symbol": "HBLENGINE",
      "name": "HBL Engineering Ltd.",
-     "mcap_cr": 20740,
+     "mcap_cr": 20659,
      "score": -32.2,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1024,7 +1024,7 @@
     {
      "symbol": "WHIRLPOOL",
      "name": "Whirlpool of India Ltd.",
-     "mcap_cr": 10349,
+     "mcap_cr": 10368,
      "score": -30.8,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1097,7 +1097,7 @@
     {
      "symbol": "COHANCE",
      "name": "Cohance Lifesciences Ltd.",
-     "mcap_cr": 21827,
+     "mcap_cr": 21930,
      "score": -28.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1170,7 +1170,7 @@
     {
      "symbol": "GODFRYPHLP",
      "name": "Godfrey Phillips India Ltd.",
-     "mcap_cr": 27110,
+     "mcap_cr": 27149,
      "score": -27.4,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1243,7 +1243,7 @@
     {
      "symbol": "PIIND",
      "name": "PI Industries Ltd.",
-     "mcap_cr": 24136,
+     "mcap_cr": 20452,
      "score": -27.3,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1316,7 +1316,7 @@
     {
      "symbol": "NEULANDLAB",
      "name": "Neuland Laboratories Ltd.",
-     "mcap_cr": 27475,
+     "mcap_cr": 28207,
      "score": -26.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1389,7 +1389,7 @@
     {
      "symbol": "ACC",
      "name": "ACC Ltd.",
-     "mcap_cr": 22076,
+     "mcap_cr": 22270,
      "score": -26.3,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1460,7 +1460,7 @@
      ]
     }
    ],
-   "count": 458
+   "count": 457
   }
  }
 }
