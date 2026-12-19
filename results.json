@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T16:59:11.092495Z",
+ "updated": "2026-12-19T08:30:32.859409Z",
  "quarters": {
   "Sep 2026 (Q2 FY27)": {
    "good": [
     {
      "symbol": "CPPLUS",
      "name": "Aditya Infotech Ltd.",
-     "mcap_cr": 54157,
+     "mcap_cr": 54416,
      "score": 75.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -77,222 +77,9 @@
      ]
     },
     {
-     "symbol": "HINDZINC",
-     "name": "Hindustan Zinc Ltd.",
-     "mcap_cr": 227238,
-     "score": 75.0,
-     "quarter": "Sep 2026 (Q2 FY27)",
-     "quarter_end": "2026-09-30",
-     "reasons": [
-      "Revenue +92% YoY",
-      "EBITDA +168% YoY",
-      "PAT +187% YoY",
-      "EBITDA margin 42.5% to 59.4%",
-      "Debt/Equity 0.22"
-     ],
-     "result": {
-      "revenue": {
-       "cur": 14582.0,
-       "prev": 13033.0,
-       "yago": 7591.0,
-       "qoq": 11.9,
-       "yoy": 92.1
-      },
-      "ebitda": {
-       "cur": 8660.0,
-       "prev": 7446.0,
-       "yago": 3225.0,
-       "qoq": 16.3,
-       "yoy": 168.5
-      },
-      "pat": {
-       "cur": 6412.0,
-       "prev": 5469.0,
-       "yago": 2234.0,
-       "qoq": 17.2,
-       "yoy": 187.0
-      },
-      "margin_cur": 59.4,
-      "margin_yago": 42.5
-     },
-     "balance": {
-      "debt": 6655.0,
-      "cash": 128.0,
-      "equity": 29966.0,
-      "de": 0.22,
-      "ocf": null
-     },
-     "announcements": [
-      {
-       "date": "04-Dec-202",
-       "title": "Shareholders meeting",
-       "text": "Hindustan Zinc Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
-       "link": "https://nsearchives.nseindia.in/corporate/HINDZINCNSE_04122026183023_SEintimation_-_Postal_Ballot_Results.pdf"
-      },
-      {
-       "date": "03-Dec-202",
-       "title": "Press Release",
-       "text": "Hindustan Zinc Limited has informed the Exchange regarding a press release dated December 03, 2026, titled \"Hindustan Zinc Limited has been recognised on the CDP  A List  for Climate Change, reinforcing its global ESG leadership\".",
-       "link": "https://nsearchives.nseindia.in/corporate/HINDZINCNSE_03122026101549_SEIntimation03122026.pdf"
-      },
-      {
-       "date": "26-Nov-202",
-       "title": "Press Release",
-       "text": "Hindustan Zinc Limited has informed the Exchange regarding a press release dated November 26, 2026, titled \"Hindustan Zinc Limited has collaborated with IIT Madras to advance Zinc-Air Battery Technology for next-generation electric mobility\".",
-       "link": "https://nsearchives.nseindia.in/corporate/HINDZINCNSE_26112026105230_SEPressrelease.pdf"
-      },
-      {
-       "date": "23-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Hindustan Zinc Limited has informed the Exchange about Transcript",
-       "link": "https://nsearchives.nseindia.in/corporate/HINDZINCNSE_23112026152321_FinalSEIntimation.pdf"
-      }
-     ]
-    },
-    {
-     "symbol": "MCX",
-     "name": "Multi Commodity Exchange of India Ltd.",
-     "mcap_cr": 103155,
-     "score": 75.0,
-     "quarter": "Sep 2026 (Q2 FY27)",
-     "quarter_end": "2026-09-30",
-     "reasons": [
-      "Revenue +114% YoY",
-      "EBITDA +142% YoY",
-      "PAT +124% YoY",
-      "EBITDA margin 73.4% to 82.8%",
-      "Debt/Equity 0.0"
-     ],
-     "result": {
-      "revenue": {
-       "cur": 799.7,
-       "prev": 702.0,
-       "yago": 373.2,
-       "qoq": 13.9,
-       "yoy": 114.3
-      },
-      "ebitda": {
-       "cur": 662.2,
-       "prev": 544.0,
-       "yago": 273.8,
-       "qoq": 21.7,
-       "yoy": 141.9
-      },
-      "pat": {
-       "cur": 454.6,
-       "prev": 413.4,
-       "yago": 203.2,
-       "qoq": 9.9,
-       "yoy": 123.7
-      },
-      "margin_cur": 82.8,
-      "margin_yago": 73.4
-     },
-     "balance": {
-      "debt": 9.1,
-      "cash": 450.4,
-      "equity": 3512.0,
-      "de": 0.0,
-      "ocf": null
-     },
-     "announcements": [
-      {
-       "date": "30-Jun-201",
-       "title": "News Verification",
-       "text": "The Exchange has sought clarification from Multi Commodity Exchange of India Limited, with respect to recent news item captioned \"CME Group may pick up stake in MCX\". The Exchange, in order to verify the accuracy or otherwise of the information reported in the media and to inform the market place so that the interest of the investors is safeguarded, had written to the company. The company has submitted its response.",
-       "link": "https://nsearchives.nseindia.in/corporate/MCX_6317_reply_30062016120659.zip"
-      },
-      {
-       "date": "10-Sep-201",
-       "title": "Spurt in Volume",
-       "text": "Spurt in Volume : Substantial increase in trading volumes have been observed in Multi Commodity Exchange of India Limited.. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Multi Commodity Exchange of India Limited has vide its letter inter-alia stated, \"With regards to increase in volume / price, the Company would not like to speculate nor would like to comment on the increase in the volume / price in the recent past, as in our opinion there are no material information which may have a bearing on the price / volume in the scrip.\"",
-       "link": "-"
-      },
-      {
-       "date": "09-May-201",
-       "title": "News Verification",
-       "text": "News Verification : The media had reports that Multi Commodity Exchange of India Limited is planning to sell its stake in Dubai Gold and Commodity Exchange(DGCX). The Exchange, in order to verify the accuracy or otherwise of the information reported in the media and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Multi Commodity Exchange of India Limited has vide its letter inter-alia stated, \"As a policy of the Company, we would not like to comment on rumours which are speculative in nature. Hence, we refrain from commenting on the said news article. As a responsible Corporate, we would like to assure you that the Company will at all times adhere to the compliance requirement in terms of the Listing Agreement in the larger interest of the shareholders and as best corporate governance practices.\"",
-       "link": "-"
-      }
-     ]
-    },
-    {
-     "symbol": "BHEL",
-     "name": "Bharat Heavy Electricals Ltd.",
-     "mcap_cr": 158678,
-     "score": 72.4,
-     "quarter": "Sep 2026 (Q2 FY27)",
-     "quarter_end": "2026-09-30",
-     "reasons": [
-      "Revenue +70% YoY",
-      "EBITDA +468% YoY",
-      "PAT +280% YoY",
-      "EBITDA margin -6.4% to 13.9%",
-      "Debt/Equity 0.22"
-     ],
-     "result": {
-      "revenue": {
-       "cur": 9300.4,
-       "prev": 7697.7,
-       "yago": 5486.9,
-       "qoq": 20.8,
-       "yoy": 69.5
-      },
-      "ebitda": {
-       "cur": 1296.9,
-       "prev": 729.5,
-       "yago": -352.3,
-       "qoq": 77.8,
-       "yoy": 468.1
-      },
-      "pat": {
-       "cur": 820.9,
-       "prev": 376.7,
-       "yago": -455.5,
-       "qoq": 117.9,
-       "yoy": 280.2
-      },
-      "margin_cur": 13.9,
-      "margin_yago": -6.4
-     },
-     "balance": {
-      "debt": 6018.2,
-      "cash": 239.4,
-      "equity": 26752.5,
-      "de": 0.22,
-      "ocf": null
-     },
-     "announcements": [
-      {
-       "date": "11-Dec-202",
-       "title": "Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-       "text": "Bharat Heavy Electricals Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
-       "link": "https://nsearchives.nseindia.in/corporate/BHEL_11122026154225_jindal11122026.pdf"
-      },
-      {
-       "date": "11-Dec-202",
-       "title": "Bagging/Receiving of orders/contracts",
-       "text": "Bharat Heavy Electricals Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-       "link": "https://nsearchives.nseindia.in/corporate/BHEL_11122026152149_order-io-nigeria11122026.pdf"
-      },
-      {
-       "date": "11-Nov-202",
-       "title": "Bagging/Receiving of orders/contracts",
-       "text": "Bharat Heavy Electricals Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-       "link": "https://nsearchives.nseindia.in/corporate/BHEL_11112026114240_orderpowergrid11112026.pdf"
-      },
-      {
-       "date": "09-Nov-202",
-       "title": "Action(s) taken or orders passed",
-       "text": "Bharat Heavy Electricals Limited has informed the Exchange about Adjudication Order passed u/s 73 of CGST Act/ TGST Act, 2017",
-       "link": "https://nsearchives.nseindia.in/corporate/BHEL_09112026170052_HYDfine09112026.pdf"
-      }
-     ]
-    },
-    {
      "symbol": "DEEPAKNTR",
      "name": "Deepak Nitrite Ltd.",
-     "mcap_cr": 22102,
+     "mcap_cr": 22576,
      "score": 70.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -365,7 +152,7 @@
     {
      "symbol": "SIGNATURE",
      "name": "Signatureglobal (India) Ltd.",
-     "mcap_cr": 12231,
+     "mcap_cr": 11827,
      "score": 70.0,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -436,294 +223,514 @@
      ]
     },
     {
-     "symbol": "DIVISLAB",
-     "name": "Divi's Laboratories Ltd.",
-     "mcap_cr": 338048,
-     "score": 68.1,
+     "symbol": "ATHERENERG",
+     "name": "Ather Energy Ltd.",
+     "mcap_cr": 87426,
+     "score": 65.7,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
      "reasons": [
-      "Revenue +52% YoY",
-      "EBITDA +96% YoY",
-      "PAT +107% YoY",
-      "EBITDA margin 35.2% to 45.2%",
-      "Debt/Equity 0.0"
+      "Revenue +63% YoY",
+      "EBITDA +182% YoY",
+      "PAT +101% YoY",
+      "EBITDA margin -10.1% to 5.1%",
+      "Operating cash flow negative",
+      "Debt/Equity 0.22"
      ],
      "result": {
       "revenue": {
-       "cur": 3676.0,
-       "prev": 3080.0,
-       "yago": 2410.0,
-       "qoq": 19.4,
-       "yoy": 52.5
+       "cur": 1464.2,
+       "prev": 1216.9,
+       "yago": 898.9,
+       "qoq": 20.3,
+       "yoy": 62.9
       },
       "ebitda": {
-       "cur": 1660.0,
-       "prev": 1319.0,
-       "yago": 848.0,
-       "qoq": 25.9,
-       "yoy": 95.8
+       "cur": 74.2,
+       "prev": 9.4,
+       "yago": -90.8,
+       "qoq": 684.9,
+       "yoy": 181.7
       },
       "pat": {
-       "cur": 1127.0,
-       "prev": 902.0,
-       "yago": 545.0,
-       "qoq": 24.9,
-       "yoy": 106.8
+       "cur": 1.3,
+       "prev": -51.1,
+       "yago": -154.1,
+       "qoq": 102.5,
+       "yoy": 100.8
       },
-      "margin_cur": 45.2,
-      "margin_yago": 35.2
+      "margin_cur": 5.1,
+      "margin_yago": -10.1
      },
      "balance": {
-      "debt": 6.0,
-      "cash": 303.0,
-      "equity": 17997.0,
-      "de": 0.0,
-      "ocf": null
+      "debt": 962.4,
+      "cash": 364.8,
+      "equity": 4285.8,
+      "de": 0.22,
+      "ocf": -3.6
      },
      "announcements": [
       {
-       "date": "13-Nov-202",
+       "date": "01-Dec-202",
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Divi's Laboratories Limited has informed the Exchange about Transcript",
-       "link": "https://nsearchives.nseindia.in/corporate/DIVISLAB_13112026113547_Transcript_Q2FY27_Earnings_Call_0711026.pdf"
+       "text": "Ather Energy Limited has informed the Exchange about Schedule of meet",
+       "link": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_01122026180050_SEintimationConferencesDec26.pdf"
       },
       {
-       "date": "07-Nov-202",
-       "title": "Outcome of Board Meeting",
-       "text": "Divi's Laboratories Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-       "link": "https://nsearchives.nseindia.in/corporate/DIVISLAB_07112026115520_Outcome_BoardMeeting_07112026_DivisLabs.pdf"
-      },
-      {
-       "date": "10-Aug-202",
-       "title": "Shareholders meeting",
-       "text": "Divi's Laboratories Limited has informed the Exchange regarding Proceedings of Annual General Meeting held on August 10, 2026. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results.",
-       "link": "https://nsearchives.nseindia.in/corporate/DIVISLAB_10082026192153_36thAGM_Outcome_DivisLab_10082026.pdf"
-      },
-      {
-       "date": "06-Aug-202",
+       "date": "05-Nov-202",
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Divi's Laboratories Limited has informed the Exchange about Transcript",
-       "link": "https://nsearchives.nseindia.in/corporate/DIVISLAB_06082026142802_Transcript_Concall_01082026.pdf"
+       "text": "Ather Energy Limited has informed the Exchange about Schedule of meet",
+       "link": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_05112026161805_SEintimationConferencesNov26.pdf"
+      },
+      {
+       "date": "30-Oct-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Ather Energy Limited has informed the Exchange about Transcript",
+       "link": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_30102026150952_EarningscallQ2FY26signed.pdf"
+      },
+      {
+       "date": "26-Oct-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Ather Energy Limited has informed the Exchange about Link of Recording",
+       "link": "https://nsearchives.nseindia.in/corporate/ATHERENERGY_26102026223349_Audiorecording.pdf"
       }
      ]
     },
     {
-     "symbol": "OBEROIRLTY",
-     "name": "Oberoi Realty Ltd.",
-     "mcap_cr": 67339,
-     "score": 67.9,
+     "symbol": "PTCIL",
+     "name": "PTC Industries Ltd.",
+     "mcap_cr": 42361,
+     "score": 65.4,
+     "quarter": "Sep 2026 (Q2 FY27)",
+     "quarter_end": "2026-09-30",
+     "reasons": [
+      "Revenue +80% YoY",
+      "EBITDA +81% YoY",
+      "PAT +84% YoY",
+      "EBITDA margin 27.2% to 27.4%",
+      "Debt/Equity 0.25"
+     ],
+     "result": {
+      "revenue": {
+       "cur": 224.3,
+       "prev": 191.8,
+       "yago": 124.6,
+       "qoq": 17.0,
+       "yoy": 80.0
+      },
+      "ebitda": {
+       "cur": 61.4,
+       "prev": 54.2,
+       "yago": 33.9,
+       "qoq": 13.2,
+       "yoy": 80.9
+      },
+      "pat": {
+       "cur": 33.3,
+       "prev": 29.2,
+       "yago": 18.1,
+       "qoq": 14.0,
+       "yoy": 83.5
+      },
+      "margin_cur": 27.4,
+      "margin_yago": 27.2
+     },
+     "balance": {
+      "debt": 390.6,
+      "cash": 9.7,
+      "equity": 1573.4,
+      "de": 0.25,
+      "ocf": null
+     },
+     "announcements": [
+      {
+       "date": "10-Dec-202",
+       "title": "Press Release",
+       "text": "PTC Industries Limited has informed the Exchange regarding a press release dated December 10, 2026, titled \"PTC Industries Completes Installation of 5,000 TPA EBCHR Furnace, Establishing Globally Rare Titanium Recycling and Refining Capability in India\".",
+       "link": "https://nsearchives.nseindia.in/corporate/PTCINDUSTRIES_10122026150745_20261210_Press_Release_EBCHR.pdf"
+      },
+      {
+       "date": "10-Dec-202",
+       "title": "Bagging/Receiving of orders/contracts",
+       "text": "PTC Industries Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+       "link": "https://nsearchives.nseindia.in/corporate/PTCINDUSTRIES_10122026142737_20261210_Press_Release_Indian_Air_force_Order.pdf"
+      },
+      {
+       "date": "10-Dec-202",
+       "title": "Press Release",
+       "text": "PTC Industries Limited has informed the Exchange regarding a press release dated December 10, 2026, titled \"PTC Industries Secures Project Sanction Order (PSO) from Indian Air Force for Design and Development of Complete 1,000 kg Aerial Bomb\".",
+       "link": "https://nsearchives.nseindia.in/corporate/PTCINDUSTRIES_10122026141902_20261210_Press_Release_Indian_Air_force_Order.pdf"
+      },
+      {
+       "date": "24-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Ptc Industries Limited has informed the Exchange about Schedule of meet",
+       "link": "https://nsearchives.nseindia.in/corporate/PTCINDUSTRIES_24112026083542_Investor_Meet_30112026_Singapore_Hongkong.pdf"
+      }
+     ]
+    },
+    {
+     "symbol": "RKFORGE",
+     "name": "Ramkrishna Forgings Ltd.",
+     "mcap_cr": 17160,
+     "score": 63.5,
+     "quarter": "Sep 2026 (Q2 FY27)",
+     "quarter_end": "2026-09-30",
+     "reasons": [
+      "Revenue +55% YoY",
+      "EBITDA +110% YoY",
+      "PAT +843% YoY",
+      "EBITDA margin 13.6% to 18.5%",
+      "Debt/Equity 0.64"
+     ],
+     "result": {
+      "revenue": {
+       "cur": 1405.4,
+       "prev": 1216.7,
+       "yago": 907.5,
+       "qoq": 15.5,
+       "yoy": 54.9
+      },
+      "ebitda": {
+       "cur": 259.8,
+       "prev": 221.3,
+       "yago": 123.5,
+       "qoq": 17.4,
+       "yoy": 110.4
+      },
+      "pat": {
+       "cur": 70.6,
+       "prev": 46.9,
+       "yago": -9.5,
+       "qoq": 50.6,
+       "yoy": 843.1
+      },
+      "margin_cur": 18.5,
+      "margin_yago": 13.6
+     },
+     "balance": {
+      "debt": 2299.1,
+      "cash": 99.7,
+      "equity": 3594.7,
+      "de": 0.64,
+      "ocf": null
+     },
+     "announcements": [
+      {
+       "date": "06-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Ramkrishna Forgings Limited has informed the Exchange about Q2 & H1 FY27 Earnings Call Transcript held on 30 October, 2026",
+       "link": "https://nsearchives.nseindia.in/corporate/RKFORGE_06112026161508_STExchQ2FY27EarningsCallTranscript.pdf"
+      },
+      {
+       "date": "31-Oct-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Ramkrishna Forgings Limited has informed the Exchange about Link of Recording",
+       "link": "https://nsearchives.nseindia.in/corporate/RKFORGE_31102026120724_Q2H1FY27EarningsCallAudioRec30Oct2026.pdf"
+      },
+      {
+       "date": "30-Oct-202",
+       "title": "Press Release",
+       "text": "Ramkrishna Forgings Limited has informed the Exchange regarding a press release dated October 30, 2026, titled \"Q2 & H1 FY27 Earnings Release\".",
+       "link": "https://nsearchives.nseindia.in/corporate/RKFORGE_30102026195822_PressReleaseQ2H1FY2730October2026.pdf"
+      },
+      {
+       "date": "30-Oct-202",
+       "title": "Investor Presentation",
+       "text": "Ramkrishna Forgings Limited has informed the Exchange about Investor Presentation",
+       "link": "https://nsearchives.nseindia.in/corporate/RKFORGE_30102026165742_InvestorEarningsPresentation30Sep26.pdf"
+      }
+     ]
+    },
+    {
+     "symbol": "SOLARINDS",
+     "name": "Solar Industries India Ltd.",
+     "mcap_cr": 180890,
+     "score": 63.1,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
      "reasons": [
       "Revenue +69% YoY",
-      "EBITDA +78% YoY",
-      "PAT +81% YoY",
-      "EBITDA margin 62.1% to 65.2%",
-      "Debt/Equity 0.14"
+      "EBITDA +76% YoY",
+      "PAT +79% YoY",
+      "EBITDA margin 27.9% to 29.0%",
+      "Debt/Equity 0.28"
      ],
      "result": {
       "revenue": {
-       "cur": 1671.0,
-       "prev": 1300.9,
-       "yago": 987.5,
-       "qoq": 28.4,
-       "yoy": 69.2
+       "cur": 3518.9,
+       "prev": 3668.2,
+       "yago": 2082.2,
+       "qoq": -4.1,
+       "yoy": 69.0
       },
       "ebitda": {
-       "cur": 1088.8,
-       "prev": 799.1,
-       "yago": 613.5,
-       "qoq": 36.3,
-       "yoy": 77.5
+       "cur": 1020.8,
+       "prev": 1032.5,
+       "yago": 581.0,
+       "qoq": -1.1,
+       "yoy": 75.7
       },
       "pat": {
-       "cur": 761.6,
-       "prev": 543.5,
-       "yago": 421.2,
-       "qoq": 40.1,
-       "yoy": 80.8
+       "cur": 617.0,
+       "prev": 652.5,
+       "yago": 345.0,
+       "qoq": -5.4,
+       "yoy": 78.9
       },
-      "margin_cur": 65.2,
-      "margin_yago": 62.1
+      "margin_cur": 29.0,
+      "margin_yago": 27.9
      },
      "balance": {
-      "debt": 2638.2,
-      "cash": 393.7,
-      "equity": 19089.9,
-      "de": 0.14,
+      "debt": 2173.7,
+      "cash": 509.4,
+      "equity": 7673.4,
+      "de": 0.28,
       "ocf": null
      },
      "announcements": [
       {
        "date": "06-Nov-202",
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Oberoi Realty Limited has informed the Exchange about Schedule of meet",
-       "link": "https://nsearchives.nseindia.in/corporate/OBEROIRLTY_06112026181131_ScheduleInvestorMeet-November.pdf"
+       "text": "Solar Industries India Limited has informed the Exchange about Transcript",
+       "link": "https://nsearchives.nseindia.in/corporate/SOLARINDS_06112026170935_ConcallTranscript.pdf"
       },
       {
-       "date": "06-Nov-202",
+       "date": "04-Nov-202",
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Oberoi Realty Limited has informed the Exchange about Schedule of meet",
-       "link": "https://nsearchives.nseindia.in/corporate/OBEROIRLTY_06112026181113_ScheduleInvestorMeet-November.pdf"
+       "text": "Solar Industries India Limited has informed the Exchange about Link of Recording",
+       "link": "https://nsearchives.nseindia.in/corporate/SOLARINDS_04112026180735_AudioRecording.pdf"
       },
       {
-       "date": "06-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Oberoi Realty Limited has informed the Exchange about Schedule of meet",
-       "link": "https://nsearchives.nseindia.in/corporate/OBEROIRLTY_06112026181232_ScheduleInvestorMeet-November.pdf"
+       "date": "03-Nov-202",
+       "title": "Investor Presentation",
+       "text": "Solar Industries India Limited has informed the Exchange about Investor Presentation",
+       "link": "https://nsearchives.nseindia.in/corporate/SOLARINDS_03112026143648_Signed_IP.pdf"
       },
       {
-       "date": "23-Oct-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Oberoi Realty Limited has informed the Exchange about Transcript of the Conference Call on Q2FY27 results and business updates",
-       "link": "https://nsearchives.nseindia.in/corporate/OBEROIRLTY_23102026174029_Concall_Transcript_Q2_26_27.pdf"
-      }
-     ]
-    },
-    {
-     "symbol": "TDPOWERSYS",
-     "name": "TD Power Systems Ltd.",
-     "mcap_cr": 20158,
-     "score": 67.6,
-     "quarter": "Sep 2026 (Q2 FY27)",
-     "quarter_end": "2026-09-30",
-     "reasons": [
-      "Revenue +126% YoY",
-      "EBITDA +142% YoY",
-      "PAT +147% YoY",
-      "EBITDA margin 19.6% to 20.9%",
-      "Debt/Equity 0.0"
-     ],
-     "result": {
-      "revenue": {
-       "cur": 841.3,
-       "prev": 640.1,
-       "yago": 371.9,
-       "qoq": 31.4,
-       "yoy": 126.2
-      },
-      "ebitda": {
-       "cur": 175.8,
-       "prev": 124.3,
-       "yago": 72.8,
-       "qoq": 41.5,
-       "yoy": 141.5
-      },
-      "pat": {
-       "cur": 123.7,
-       "prev": 86.3,
-       "yago": 50.1,
-       "qoq": 43.4,
-       "yoy": 147.1
-      },
-      "margin_cur": 20.9,
-      "margin_yago": 19.6
-     },
-     "balance": {
-      "debt": 0.0,
-      "cash": 288.9,
-      "equity": 1339.6,
-      "de": 0.0,
-      "ocf": null
-     },
-     "announcements": [
-      {
-       "date": "02-Dec-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "TD Power Systems Limited has informed the Exchange about Schedule of Analyst / Investor Meet",
-       "link": "https://nsearchives.nseindia.in/corporate/TDPOWERSYS_02122026160127_Cover_Letter-SG123456789.pdf"
-      },
-      {
-       "date": "02-Dec-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "TD Power Systems Limited has informed the Exchange about Schedule of Analyst / Investor Meet",
-       "link": "https://nsearchives.nseindia.in/corporate/TDPOWERSYS_02122026160151_Cover_Letter-SG123456789.pdf"
-      },
-      {
-       "date": "19-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "TD Power Systems Limited has informed the Exchange about Transcript",
-       "link": "https://nsearchives.nseindia.in/corporate/TDPOWERSYS_19112026173453_CL_-_Transcript_-_sg.pdf"
-      },
-      {
-       "date": "13-Nov-202",
-       "title": "Copy of Newspaper Publication",
-       "text": "TD Power Systems Limited has informed the Exchange about Copy of Newspaper Publication of financial results for the quarter and half year ended September 30, 2026",
-       "link": "https://nsearchives.nseindia.in/corporate/TDPOWERSYS_13112026152712_Newspaper_intimation_-_sg.pdf"
-      }
-     ]
-    },
-    {
-     "symbol": "ASTERDM",
-     "name": "Aster DM Quality Care Ltd.",
-     "mcap_cr": 74913,
-     "score": 66.4,
-     "quarter": "Sep 2026 (Q2 FY27)",
-     "quarter_end": "2026-09-30",
-     "reasons": [
-      "Revenue +162% YoY",
-      "EBITDA +201% YoY",
-      "PAT +206% YoY",
-      "EBITDA margin 21.8% to 25.0%",
-      "Debt/Equity 0.76"
-     ],
-     "result": {
-      "revenue": {
-       "cur": 2829.2,
-       "prev": 1310.7,
-       "yago": 1077.9,
-       "qoq": 115.9,
-       "yoy": 162.5
-      },
-      "ebitda": {
-       "cur": 706.9,
-       "prev": 293.0,
-       "yago": 234.8,
-       "qoq": 141.3,
-       "yoy": 201.1
-      },
-      "pat": {
-       "cur": 262.0,
-       "prev": 16.1,
-       "yago": 85.5,
-       "qoq": 1531.5,
-       "yoy": 206.4
-      },
-      "margin_cur": 25.0,
-      "margin_yago": 21.8
-     },
-     "balance": {
-      "debt": 5940.4,
-      "cash": 776.1,
-      "equity": 7790.4,
-      "de": 0.76,
-      "ocf": null
-     },
-     "announcements": [
-      {
-       "date": "15-Dec-202",
-       "title": "Shareholders meeting",
-       "text": "Aster DM Quality Care Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
-       "link": "https://nsearchives.nseindia.in/corporate/ASTERDM2_15122026184654_OutcomeofPBs.pdf"
-      },
-      {
-       "date": "08-Dec-202",
+       "date": "03-Nov-202",
        "title": "Press Release",
-       "text": "Aster DM Quality Care Limited has informed the Exchange regarding a press release dated December 08, 2026, titled \"Aster Hospital, Trivandrum to open in February 2027\".",
-       "link": "https://nsearchives.nseindia.in/corporate/ASTERDM2_08122026134313_SEsigned.pdf"
+       "text": "Solar Industries India Limited has informed the Exchange regarding a press release dated November 03, 2026, titled \"Updates on Unaudited Financial Results (Standalone & Consolidated) of the Company for the quarter and half year ended on September 30, 2026.\".",
+       "link": "https://nsearchives.nseindia.in/corporate/SOLARINDS_03112026142931_Press_Release_sdcs.pdf"
+      }
+     ]
+    },
+    {
+     "symbol": "WELSPUNLIV",
+     "name": "Welspun Living Ltd.",
+     "mcap_cr": 27396,
+     "score": 59.1,
+     "quarter": "Sep 2026 (Q2 FY27)",
+     "quarter_end": "2026-09-30",
+     "reasons": [
+      "Revenue +16% YoY",
+      "EBITDA +120% YoY",
+      "PAT +1203% YoY",
+      "EBITDA margin 6.9% to 13.0%",
+      "Debt/Equity 0.47"
+     ],
+     "result": {
+      "revenue": {
+       "cur": 2838.1,
+       "prev": 2795.4,
+       "yago": 2440.9,
+       "qoq": 1.5,
+       "yoy": 16.3
+      },
+      "ebitda": {
+       "cur": 369.6,
+       "prev": 355.1,
+       "yago": 168.1,
+       "qoq": 4.1,
+       "yoy": 119.9
+      },
+      "pat": {
+       "cur": 169.1,
+       "prev": 160.7,
+       "yago": 13.0,
+       "qoq": 5.2,
+       "yoy": 1202.8
+      },
+      "margin_cur": 13.0,
+      "margin_yago": 6.9
+     },
+     "balance": {
+      "debt": 2405.0,
+      "cash": 856.6,
+      "equity": 5066.0,
+      "de": 0.47,
+      "ocf": null
+     },
+     "announcements": [
+      {
+       "date": "23-Nov-202",
+       "title": "Investor Presentation",
+       "text": "Welspun Living Limited has informed the Exchange about Investor Presentation",
+       "link": "https://nsearchives.nseindia.in/corporate/WELSPUNIND_23112026102652_Reg30_Presentation_23112026_World_signed.pdf"
       },
       {
-       "date": "02-Dec-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Aster DM Quality Care Limited has informed the Exchange about Schedule of meet that the Company will be participating in the Non-deal Roadshow organized by Kotak Mahindra Capital Company Limited on 8th December 2026 and 9th December 2026",
-       "link": "https://nsearchives.nseindia.in/corporate/ASTERDM2_02122026194956_SEInt2122026s.pdf"
+       "date": "23-Nov-202",
+       "title": "Investor Presentation",
+       "text": "Welspun Living Limited has informed the Exchange about Investor Presentation",
+       "link": "https://nsearchives.nseindia.in/corporate/WELSPUNIND_23112026102255_Reg30_Presentation_23112026__Company_signed.pdf"
       },
       {
-       "date": "13-Nov-202",
+       "date": "21-Nov-202",
+       "title": "General Updates",
+       "text": "Welspun Living Limited has informed the Exchange about the Outcome of Board Meeting held on November 21, 2026.",
+       "link": "https://nsearchives.nseindia.in/corporate/WELSPUNIND_21112026191630_Reg30_Outcome_21112026_signed.pdf"
+      },
+      {
+       "date": "21-Nov-202",
+       "title": "Outcome of Board Meeting",
+       "text": "Welspun Living Limited has informed the Exchange regarding Outcome of Board Meeting held on November 21, 2026.",
+       "link": "https://nsearchives.nseindia.in/corporate/WELSPUNIND_21112026191142_Reg30_Outcome_21112026_signed.pdf"
+      }
+     ]
+    },
+    {
+     "symbol": "HEGAM",
+     "name": "HEG Advanced Materials Ltd.",
+     "mcap_cr": 11942,
+     "score": 58.6,
+     "quarter": "Sep 2026 (Q2 FY27)",
+     "quarter_end": "2026-09-30",
+     "reasons": [
+      "Revenue +144% YoY",
+      "EBITDA +143% YoY",
+      "PAT +58% YoY",
+      "EBITDA margin 73.2% to 72.7%",
+      "Debt/Equity 0.45"
+     ],
+     "result": {
+      "revenue": {
+       "cur": 429.9,
+       "prev": 680.8,
+       "yago": 175.9,
+       "qoq": -36.8,
+       "yoy": 144.4
+      },
+      "ebitda": {
+       "cur": 312.8,
+       "prev": 234.3,
+       "yago": 128.8,
+       "qoq": 33.5,
+       "yoy": 142.8
+      },
+      "pat": {
+       "cur": 306.1,
+       "prev": 122.3,
+       "yago": 193.3,
+       "qoq": 150.2,
+       "yoy": 58.3
+      },
+      "margin_cur": 72.7,
+      "margin_yago": 73.2
+     },
+     "balance": {
+      "debt": 1135.1,
+      "cash": 244.4,
+      "equity": 2505.4,
+      "de": 0.45,
+      "ocf": null
+     },
+     "announcements": [
+      {
+       "date": "14-Dec-202",
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Aster DM Quality Care Limited has informed the Exchange about Transcript",
-       "link": "https://nsearchives.nseindia.in/corporate/ASTERDM2_13112026182415_SEintimationTranscriptsigned.pdf"
+       "text": "HEG Advanced Materials Limited has informed the Exchange about Schedule of meet",
+       "link": "https://nsearchives.nseindia.in/corporate/HEGAM_14122026193432_STEX_Investor_meet_PhillipCapital.pdf"
+      },
+      {
+       "date": "11-Dec-202",
+       "title": "Outcome of Board Meeting",
+       "text": "HEG Advanced Materials Limited has informed the Exchange regarding Outcome of Board Meeting held on December 11, 2026.",
+       "link": "https://nsearchives.nseindia.in/corporate/HEGAM_11122026191008_HEGAMBMoutcome_11122026.pdf"
+      },
+      {
+       "date": "01-Dec-202",
+       "title": "Press Release",
+       "text": "HEG Advanced Materials Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Replus Engitech and EKA Mobility Sign MoU to Power Around 9,000 Electric Buses and Trucks with Up to 3 GWh of Battery Supply\".",
+       "link": "https://nsearchives.nseindia.in/corporate/HEGAM_01122026111755_STEX_IKAMobilityPressRelease.pdf"
+      },
+      {
+       "date": "30-Nov-202",
+       "title": "Shareholders meeting",
+       "text": "HEG Advanced Materials Limited has submitted the Exchange a copy Srutinizers report of  Postal Ballot. Further, the company has informed the Exchange regarding voting results.",
+       "link": "https://nsearchives.nseindia.in/corporate/HEGAM_30112026200859_1StEX_Voting_results_30112026.pdf"
+      }
+     ]
+    },
+    {
+     "symbol": "NAVA",
+     "name": "Nava Ltd.",
+     "mcap_cr": 14626,
+     "score": 58.5,
+     "quarter": "Sep 2026 (Q2 FY27)",
+     "quarter_end": "2026-09-30",
+     "reasons": [
+      "Revenue +30% YoY",
+      "EBITDA +64% YoY",
+      "PAT +144% YoY",
+      "EBITDA margin 35.4% to 44.8%",
+      "Debt/Equity 0.32"
+     ],
+     "result": {
+      "revenue": {
+       "cur": 1252.3,
+       "prev": 1211.8,
+       "yago": 963.7,
+       "qoq": 3.3,
+       "yoy": 29.9
+      },
+      "ebitda": {
+       "cur": 560.5,
+       "prev": 583.5,
+       "yago": 341.2,
+       "qoq": -3.9,
+       "yoy": 64.3
+      },
+      "pat": {
+       "cur": 315.4,
+       "prev": 277.3,
+       "yago": 129.5,
+       "qoq": 13.8,
+       "yoy": 143.6
+      },
+      "margin_cur": 44.8,
+      "margin_yago": 35.4
+     },
+     "balance": {
+      "debt": 3005.2,
+      "cash": 2011.5,
+      "equity": 9280.2,
+      "de": 0.32,
+      "ocf": null
+     },
+     "announcements": [
+      {
+       "date": "10-Dec-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "NAVA LIMITED has informed the Exchange about ntimation of Schedule of Meeting with Investor Fund/Institutional Investor",
+       "link": "https://nsearchives.nseindia.in/corporate/NBVENTURES_10122026202011_Disclosure.pdf"
+      },
+      {
+       "date": "18-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "NAVA LIMITED has informed the Exchange about Transcript",
+       "link": "https://nsearchives.nseindia.in/corporate/NBVENTURES_18112026151631_Disclosure.pdf"
+      },
+      {
+       "date": "12-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "NAVA LIMITED has informed the Exchange about Link of Recording",
+       "link": "https://nsearchives.nseindia.in/corporate/NBVENTURES_12112026184500_Disclosure.pdf"
+      },
+      {
+       "date": "12-Nov-202",
+       "title": "General Updates",
+       "text": "NAVA LIMITED has informed the Exchange about \"Presentation for the quarter ended 30.09.2026\"",
+       "link": "https://nsearchives.nseindia.in/corporate/NBVENTURES_12112026122714_Disclosure.pdf"
       }
      ]
     }
@@ -732,24 +739,24 @@
     {
      "symbol": "GLENMARK",
      "name": "Glenmark Pharmaceuticals Ltd.",
-     "mcap_cr": 92880,
-     "score": -32.7,
+     "mcap_cr": 91624,
+     "score": -32.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
      "reasons": [
-      "Revenue -31% YoY",
+      "Revenue -30% YoY",
       "EBITDA -66% YoY",
       "PAT -57% YoY",
-      "EBITDA margin 42.6% to 20.8%",
+      "EBITDA margin 42.3% to 20.4%",
       "Debt/Equity 0.13"
      ],
      "result": {
       "revenue": {
-       "cur": 4157.1,
-       "prev": 3931.7,
-       "yago": 6003.8,
+       "cur": 4247.3,
+       "prev": 4018.5,
+       "yago": 6046.9,
        "qoq": 5.7,
-       "yoy": -30.8
+       "yoy": -29.8
       },
       "ebitda": {
        "cur": 866.3,
@@ -765,8 +772,8 @@
        "qoq": -45.4,
        "yoy": -56.8
       },
-      "margin_cur": 20.8,
-      "margin_yago": 42.6
+      "margin_cur": 20.4,
+      "margin_yago": 42.3
      },
      "balance": {
       "debt": 1407.5,
@@ -803,82 +810,9 @@
      ]
     },
     {
-     "symbol": "SAMMAANCAP",
-     "name": "Sammaan Capital Ltd.",
-     "mcap_cr": 15712,
-     "score": -32.4,
-     "quarter": "Sep 2026 (Q2 FY27)",
-     "quarter_end": "2026-09-30",
-     "reasons": [
-      "Revenue -26% YoY",
-      "EBITDA -37% YoY",
-      "PAT -7% YoY",
-      "EBITDA margin 84.7% to 73.0%",
-      "Debt/Equity 2.39"
-     ],
-     "result": {
-      "revenue": {
-       "cur": 1194.7,
-       "prev": 1136.9,
-       "yago": 1625.9,
-       "qoq": 5.1,
-       "yoy": -26.5
-      },
-      "ebitda": {
-       "cur": 872.4,
-       "prev": 925.9,
-       "yago": 1376.8,
-       "qoq": -5.8,
-       "yoy": -36.6
-      },
-      "pat": {
-       "cur": 312.3,
-       "prev": 243.3,
-       "yago": 334.3,
-       "qoq": 28.4,
-       "yoy": -6.6
-      },
-      "margin_cur": 73.0,
-      "margin_yago": 84.7
-     },
-     "balance": {
-      "debt": 46375.5,
-      "cash": 3593.9,
-      "equity": 19444.6,
-      "de": 2.39,
-      "ocf": null
-     },
-     "announcements": [
-      {
-       "date": "10-Dec-202",
-       "title": "Spurt in Volume",
-       "text": "Significant increase in volume has been observed in Sammaan Capital Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Sammaan Capital Limited has submitted their response.",
-       "link": "https://nsearchives.nseindia.in/corporate/IHFL_10122026110024_SCL_NSE_Reply.pdf"
-      },
-      {
-       "date": "09-Dec-202",
-       "title": "Spurt in Volume",
-       "text": "Significant increase in volume has been observed in Sammaan Capital Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the company. The response from the company is awaited.",
-       "link": "-"
-      },
-      {
-       "date": "17-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Pursuant to the provisions of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, please find enclosed the transcript of earnings conference call hosted by the Company on November 14, 2026.",
-       "link": "https://nsearchives.nseindia.in/corporate/IHFL_17112026183546_SCL_intimation_Transcript_17Nov26.pdf"
-      },
-      {
-       "date": "15-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "We refer to our intimation dated November 11, 2026, informing about the conference call to be hosted by the Company on November 14, 2026 to discuss the financial results of the Company for the quarter and half-year ended September 30, 2026. In this connection, pursuant to the provisions of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended, the Company has uploaded the audio recording of the conference call hosted by it on November 14, 2026, to discuss the financial results of the Company for the quarter and half-year ended September 30, 2026, on its website. For details refer attached PDF.",
-       "link": "https://nsearchives.nseindia.in/corporate/IHFL_15112026113849_SCL_intimation_Audio_recording_link_15November2026.pdf"
-      }
-     ]
-    },
-    {
      "symbol": "NATCOPHARM",
      "name": "NATCO Pharma Ltd.",
-     "mcap_cr": 16385,
+     "mcap_cr": 17295,
      "score": -32.2,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -951,7 +885,7 @@
     {
      "symbol": "HBLENGINE",
      "name": "HBL Engineering Ltd.",
-     "mcap_cr": 20352,
+     "mcap_cr": 20077,
      "score": -32.2,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1022,82 +956,82 @@
      ]
     },
     {
-     "symbol": "WHIRLPOOL",
-     "name": "Whirlpool of India Ltd.",
-     "mcap_cr": 10279,
-     "score": -30.8,
+     "symbol": "MAZDOCK",
+     "name": "Mazagoan Dock Shipbuilders Ltd.",
+     "mcap_cr": 74625,
+     "score": -29.1,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
      "reasons": [
-      "Revenue -23% YoY",
-      "EBITDA -63% YoY",
-      "PAT -83% YoY",
-      "EBITDA margin 10.9% to 5.2%",
+      "Revenue -16% YoY",
+      "EBITDA -54% YoY",
+      "PAT -54% YoY",
+      "EBITDA margin 33.0% to 18.3%",
       "Debt/Equity 0.08"
      ],
      "result": {
       "revenue": {
-       "cur": 1873.1,
-       "prev": 2726.8,
-       "yago": 2432.3,
-       "qoq": -31.3,
-       "yoy": -23.0
+       "cur": 2446.1,
+       "prev": 2942.7,
+       "yago": 2929.2,
+       "qoq": -16.9,
+       "yoy": -16.5
       },
       "ebitda": {
-       "cur": 97.7,
-       "prev": 208.0,
-       "yago": 265.2,
-       "qoq": -53.0,
-       "yoy": -63.1
+       "cur": 447.5,
+       "prev": 759.8,
+       "yago": 966.0,
+       "qoq": -41.1,
+       "yoy": -53.7
       },
       "pat": {
-       "cur": 25.1,
-       "prev": 102.9,
-       "yago": 145.7,
-       "qoq": -75.6,
-       "yoy": -82.8
+       "cur": 344.1,
+       "prev": 549.4,
+       "yago": 749.4,
+       "qoq": -37.4,
+       "yoy": -54.1
       },
-      "margin_cur": 5.2,
-      "margin_yago": 10.9
+      "margin_cur": 18.3,
+      "margin_yago": 33.0
      },
      "balance": {
-      "debt": 327.3,
-      "cash": 248.5,
-      "equity": 4223.9,
+      "debt": 810.8,
+      "cash": 683.2,
+      "equity": 10459.1,
       "de": 0.08,
       "ocf": null
      },
      "announcements": [
       {
-       "date": "25-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Whirlpool of India Limited has informed the Exchange about Transcript",
-       "link": "https://nsearchives.nseindia.in/corporate/WHIRLPOOL_25112026150500_SEIntimation_transcript_signed.pdf"
+       "date": "28-Oct-202",
+       "title": "Copy of Newspaper Publication",
+       "text": "Mazagon Dock Shipbuilders Limited has informed the Exchange about Copy of Newspaper Publication for Unaudited Financial Results for the quarter ended 30 September 2026.",
+       "link": "https://nsearchives.nseindia.in/corporate/MAZDOCK_28102026155600_Newspaper_Advertisement.pdf"
       },
       {
-       "date": "19-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Whirlpool of India Limited has informed the Exchange about Link of Recording",
-       "link": "https://nsearchives.nseindia.in/corporate/WHIRLPOOL_19112026194238_Audio_Recording_signed.pdf"
+       "date": "27-Oct-202",
+       "title": "General Updates",
+       "text": "Mazagon Dock Shipbuilders Limited has informed the Exchange about Corporate Investors Presentation on Company's Performance for the quarter and period ended on 30 September 2026.",
+       "link": "https://nsearchives.nseindia.in/corporate/MAZDOCK_27102026180421_Investor_Presentation.pdf"
       },
       {
-       "date": "19-Nov-202",
+       "date": "27-Oct-202",
+       "title": "Outcome of Board Meeting",
+       "text": "Mazagon Dock Shipbuilders Limited has submitted to the Exchange, the Unaudited Financial Results (Standalone & Consolidated) of the Company for the quarter and period ended on 30 September 2026.",
+       "link": "https://nsearchives.nseindia.in/corporate/MAZDOCK_27102026143906_Outcome_of_BM_27102026.pdf"
+      },
+      {
+       "date": "23-Sep-202",
        "title": "Investor Presentation",
-       "text": "Whirlpool of India Limited has informed the Exchange about Investor Presentation",
-       "link": "https://nsearchives.nseindia.in/corporate/WHIRLPOOL_19112026133832_SE_Intimation_signed.pdf"
-      },
-      {
-       "date": "11-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "Whirlpool of India Limited has informed the Exchange about Schedule of meet",
-       "link": "https://nsearchives.nseindia.in/corporate/WHIRLPOOL_11112026160204_Intimation_of_Date_and_Schedule_signed__2_.pdf"
+       "text": "Mazagon Dock Shipbuilders Limited has informed the Exchange about Investor Presentation",
+       "link": "https://nsearchives.nseindia.in/corporate/MAZDOCK_23092026141617_SE_Disc_Investor_Meet_Presentation.pdf"
       }
      ]
     },
     {
      "symbol": "COHANCE",
      "name": "Cohance Lifesciences Ltd.",
-     "mcap_cr": 21634,
+     "mcap_cr": 21523,
      "score": -28.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1168,82 +1102,9 @@
      ]
     },
     {
-     "symbol": "GODFRYPHLP",
-     "name": "Godfrey Phillips India Ltd.",
-     "mcap_cr": 26141,
-     "score": -27.4,
-     "quarter": "Sep 2026 (Q2 FY27)",
-     "quarter_end": "2026-09-30",
-     "reasons": [
-      "Revenue -10% YoY",
-      "EBITDA -40% YoY",
-      "PAT -47% YoY",
-      "EBITDA margin 32.5% to 21.6%",
-      "Debt/Equity 0.04"
-     ],
-     "result": {
-      "revenue": {
-       "cur": 1332.3,
-       "prev": 1191.8,
-       "yago": 1474.2,
-       "qoq": 11.8,
-       "yoy": -9.6
-      },
-      "ebitda": {
-       "cur": 287.3,
-       "prev": 288.0,
-       "yago": 479.0,
-       "qoq": -0.2,
-       "yoy": -40.0
-      },
-      "pat": {
-       "cur": 189.9,
-       "prev": 198.4,
-       "yago": 356.3,
-       "qoq": -4.3,
-       "yoy": -46.7
-      },
-      "margin_cur": 21.6,
-      "margin_yago": 32.5
-     },
-     "balance": {
-      "debt": 222.4,
-      "cash": 9.8,
-      "equity": 6098.2,
-      "de": 0.04,
-      "ocf": null
-     },
-     "announcements": [
-      {
-       "date": "06-Nov-202",
-       "title": "Copy of Newspaper Publication",
-       "text": "Godfrey Phillips India Limited has informed the Exchange about Copy of Newspaper Publication of extract of financial results for the quarter ended 30th September 2026.",
-       "link": "https://nsearchives.nseindia.in/corporate/PANKAJCHAWLA_06112026124130_Newspaper_intimation_financials.pdf"
-      },
-      {
-       "date": "05-Nov-202",
-       "title": "General Updates",
-       "text": "Godfrey Phillips India Limited has informed the Exchange about Earnings Presentation H1 FY 2026-27",
-       "link": "https://nsearchives.nseindia.in/corporate/PANKAJCHAWLA_05112026184719_Earnings_Presenattion.pdf"
-      },
-      {
-       "date": "05-Nov-202",
-       "title": "Outcome of Board Meeting",
-       "text": "Godfrey Phillips India Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-       "link": "https://nsearchives.nseindia.in/corporate/PANKAJCHAWLA_05112026174312_Outcome_of_Board_Meeting-05-11-2026.pdf"
-      },
-      {
-       "date": "28-Jul-202",
-       "title": "Copy of Newspaper Publication",
-       "text": "Submission of Advertisement clipping of the extract of the Unaudited Standalone and Consolidated Financial results of the Company for the Quarter ended 30th June 2026.",
-       "link": "https://nsearchives.nseindia.in/corporate/PANKAJCHAWLA_28072026121608_Newspaper_Advertisment.pdf"
-      }
-     ]
-    },
-    {
      "symbol": "PIIND",
      "name": "PI Industries Ltd.",
-     "mcap_cr": 20253,
+     "mcap_cr": 20144,
      "score": -27.3,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1288,6 +1149,12 @@
      },
      "announcements": [
       {
+       "date": "19-Dec-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "PI Industries Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet",
+       "link": "https://nsearchives.nseindia.in/corporate/PIIND_19122026132131_SE_Intimationsd.pdf"
+      },
+      {
        "date": "14-Dec-202",
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
        "text": "PI Industries Limited has informed the Exchange about Schedule of meet with Analysts/ Investor(s)",
@@ -1304,19 +1171,13 @@
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
        "text": "PI Industries Limited has informed the Exchange about Schedule of meet with Trust Mutual Fund",
        "link": "https://nsearchives.nseindia.in/corporate/PIIND_30112026172641_Intimation-_Investor_call_30112026.pdf"
-      },
-      {
-       "date": "27-Nov-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "PI Industries Limited has informed the Exchange about Schedule of meet with Aikya Investment Management",
-       "link": "https://nsearchives.nseindia.in/corporate/PIIND_27112026171357_Intimation-_Investor_call_26112026.pdf"
       }
      ]
     },
     {
      "symbol": "NEULANDLAB",
      "name": "Neuland Laboratories Ltd.",
-     "mcap_cr": 29445,
+     "mcap_cr": 29566,
      "score": -26.5,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1389,7 +1250,7 @@
     {
      "symbol": "ACC",
      "name": "ACC Ltd.",
-     "mcap_cr": 20844,
+     "mcap_cr": 20232,
      "score": -26.3,
      "quarter": "Sep 2026 (Q2 FY27)",
      "quarter_end": "2026-09-30",
@@ -1458,9 +1319,155 @@
        "link": "https://nsearchives.nseindia.in/corporate/ACC_1_03112026172336_ACC_Transcript_03112026.pdf"
       }
      ]
+    },
+    {
+     "symbol": "TRITURBINE",
+     "name": "Triveni Turbine Ltd.",
+     "mcap_cr": 15358,
+     "score": -24.7,
+     "quarter": "Sep 2026 (Q2 FY27)",
+     "quarter_end": "2026-09-30",
+     "reasons": [
+      "Revenue -3% YoY",
+      "EBITDA -36% YoY",
+      "PAT -42% YoY",
+      "EBITDA margin 26.3% to 17.4%",
+      "Debt/Equity 0.02"
+     ],
+     "result": {
+      "revenue": {
+       "cur": 491.0,
+       "prev": 442.7,
+       "yago": 506.2,
+       "qoq": 10.9,
+       "yoy": -3.0
+      },
+      "ebitda": {
+       "cur": 85.5,
+       "prev": 79.7,
+       "yago": 133.0,
+       "qoq": 7.3,
+       "yoy": -35.7
+      },
+      "pat": {
+       "cur": 53.3,
+       "prev": 51.1,
+       "yago": 91.2,
+       "qoq": 4.3,
+       "yoy": -41.6
+      },
+      "margin_cur": 17.4,
+      "margin_yago": 26.3
+     },
+     "balance": {
+      "debt": 33.5,
+      "cash": 91.7,
+      "equity": 1496.4,
+      "de": 0.02,
+      "ocf": null
+     },
+     "announcements": [
+      {
+       "date": "19-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Triveni Turbine Limited has informed the Exchange about Schedule of meet",
+       "link": "https://nsearchives.nseindia.in/corporate/TRITURBINE_19112026173125_IntimationregardingInvestormeet_26112026.pdf"
+      },
+      {
+       "date": "18-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Triveni Turbine Limited has informed the Exchange about Schedule of meet",
+       "link": "https://nsearchives.nseindia.in/corporate/TRITURBINE_18112026181724_IntimationregardingInvestormeet_23112026.pdf"
+      },
+      {
+       "date": "18-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Triveni Turbine Limited has informed the Exchange about Transcript",
+       "link": "https://nsearchives.nseindia.in/corporate/TRITURBINE_18112026180922_IntimationRegardingTranscript_12112026.pdf"
+      },
+      {
+       "date": "12-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Triveni Turbine Limited has informed the Exchange about Schedule of meet",
+       "link": "https://nsearchives.nseindia.in/corporate/TRITURBINE_12112026175916_IntimationregardingInvestormeet_17112026_sd.pdf"
+      }
+     ]
+    },
+    {
+     "symbol": "AMBUJACEM",
+     "name": "Ambuja Cements Ltd.",
+     "mcap_cr": 84732,
+     "score": -23.5,
+     "quarter": "Sep 2026 (Q2 FY27)",
+     "quarter_end": "2026-09-30",
+     "reasons": [
+      "Revenue +0% YoY",
+      "EBITDA -34% YoY",
+      "PAT -89% YoY",
+      "EBITDA margin 22.2% to 14.6%",
+      "Debt/Equity 0.02"
+     ],
+     "result": {
+      "revenue": {
+       "cur": 9156.0,
+       "prev": 9474.0,
+       "yago": 9130.0,
+       "qoq": -3.4,
+       "yoy": 0.3
+      },
+      "ebitda": {
+       "cur": 1334.0,
+       "prev": 1763.0,
+       "yago": 2023.0,
+       "qoq": -24.3,
+       "yoy": -34.1
+      },
+      "pat": {
+       "cur": 193.0,
+       "prev": 577.0,
+       "yago": 1774.0,
+       "qoq": -66.6,
+       "yoy": -89.1
+      },
+      "margin_cur": 14.6,
+      "margin_yago": 22.2
+     },
+     "balance": {
+      "debt": 1003.0,
+      "cash": 395.0,
+      "equity": 59672.0,
+      "de": 0.02,
+      "ocf": null
+     },
+     "announcements": [
+      {
+       "date": "30-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Ambuja Cements Limited has informed the Exchange about interaction with Investors / Analysts on December 9, 2026.",
+       "link": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_30112026182423_ACL_Disclosure_30112026.pdf"
+      },
+      {
+       "date": "18-Nov-202",
+       "title": "Press Release",
+       "text": "Ambuja Cements Limited has informed the Exchange regarding a press release dated November 18, 2026, titled \"Adani Cement Flags Off Heavy-Duty Electric Trucks for Clinker & Cement Transport\".",
+       "link": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_18112026110657_ACL_Media_Release_18112026_Final.pdf"
+      },
+      {
+       "date": "11-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Ambuja Cements Limited has informed the Exchange about interaction with Investors / Analysts on November 16, 2026.",
+       "link": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_11112026110635_ACL_Disclosure_16112026.pdf"
+      },
+      {
+       "date": "03-Nov-202",
+       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
+       "text": "Ambuja Cements Limited has informed the exchange regarding Transcript of earning call held on October 29, 2026, pertaining to Unaudited financial results of the company for quarter and half year ended September 30, 2026",
+       "link": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_03112026165105_ACL_Investor_Transcript_03112026.pdf"
+      }
+     ]
     }
    ],
-   "count": 457
+   "count": 459
   }
  }
 }
