@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:30:31.982325Z",
+ "updated": "2026-12-26T09:05:28.383869Z",
  "quarters": {
   "Sep 2026 (Q2 FY27)": {
    "good": [
@@ -1149,6 +1149,12 @@
      },
      "announcements": [
       {
+       "date": "26-Dec-202",
+       "title": "Action(s) taken or orders passed",
+       "text": "PI Industries Limited has informed the Exchange about receipt of an Order under Section 73 from the Department of Goods and Service Tax, Maharashtra",
+       "link": "https://nsearchives.nseindia.in/corporate/PIIND_26122026093325_GSTOrderDisclosureFsd.pdf"
+      },
+      {
        "date": "21-Dec-202",
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
        "text": "PI Industries Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet",
@@ -1165,12 +1171,6 @@
        "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
        "text": "PI Industries Limited has informed the Exchange about Schedule of meet with Analysts/ Investor(s)",
        "link": "https://nsearchives.nseindia.in/corporate/PIIND_14122026180505_Intimation-_Investor_call_14122026.pdf"
-      },
-      {
-       "date": "01-Dec-202",
-       "title": "Analysts/Institutional Investor Meet/Con. Call Updates",
-       "text": "PI Industries Limited has informed the Exchange about Update on Intimation filed under Regulation 30(6) of SEBI (LODR) Regulations, 2015 regarding interaction with Analysts/lnvestor(s)",
-       "link": "https://nsearchives.nseindia.in/corporate/PIIND_01122026182115_Intimation-_Investor_call_01122026.pdf"
       }
      ]
     },
